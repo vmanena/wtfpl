@@ -134,7 +134,7 @@
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 12px;
-      margin: 20px 0 0;
+      margin: 0 0 16px;
     }
 
     .license-facts > div {
@@ -551,9 +551,6 @@
         <p class="lead">Dílo pod licencí WTFPL můžete používat, kopírovat, upravovat, šířit i komerčně využívat. Licence sama nevyžaduje uvedení autora ani další svolení.</p>
         <h2 class="sr-only">Úplné znění licence WTFPL</h2>
         <div class="license-layout">
-          <div class="license" aria-label="Celý text licence WTFPL">
-            <pre id="license-text"><!-- CONTENT:LICENSE --></pre>
-          </div>
           <dl class="license-facts" aria-label="Licence v kostce">
             <div>
               <dt>Verze</dt>
@@ -568,6 +565,9 @@
               <dd>Krátká, čitelná, bez balastu</dd>
             </div>
           </dl>
+          <div class="license" aria-label="Celý text licence WTFPL">
+            <pre id="license-text"><!-- CONTENT:LICENSE --></pre>
+          </div>
           <div class="license-tools">
             <a class="button" href="license.txt" download="LICENSE">Stáhnout LICENSE</a>
             <div class="license-links">
