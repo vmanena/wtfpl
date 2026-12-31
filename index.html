@@ -218,11 +218,102 @@
       text-decoration: none;
     }
 
+    .logo-options {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .logo-option {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 10px;
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: rgba(255,255,255,.72);
+      text-align: center;
+    }
+
+    .logo-preview {
+      display: grid;
+      place-items: center;
+      min-height: 108px;
+      padding: 12px;
+      border-radius: 10px;
+      background: #fff;
+    }
+
+    .logo-preview.dark {
+      background: #141414;
+    }
+
+    .logo-preview img {
+      display: block;
+      width: 100px;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .logo-option strong {
+      font-size: .9rem;
+    }
+
+    .logo-actions, .copy-actions {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+      width: 100%;
+    }
+
+    .copy-actions {
+      grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+    }
+
+    .logo-actions a, .copy-actions button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 36px;
+      padding: 5px 4px;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      background: #fff;
+      color: var(--text);
+      line-height: 1.2;
+      font-family: inherit;
+      font-size: .8rem;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+
+    .logo-actions a:hover, .logo-actions a:focus-visible,
+    .copy-actions button:hover, .copy-actions button:focus-visible {
+      border-color: var(--muted);
+      background: #f3f4f5;
+    }
+
+    .copy-actions[hidden] { display: none; }
+
+    .copy-actions button[data-copied="true"] {
+      background: #141414;
+      border-color: #141414;
+      color: white;
+    }
+
+    .badge-library {
+      margin-top: 18px;
+    }
+
     .badge-group {
       margin-top: 20px;
     }
 
-    .badge-group h3 {
+    .badge-group h3, .badge-legacy summary {
       font-size: .96rem;
       margin: 0 0 10px;
       font-weight: 650;
@@ -230,50 +321,88 @@
 
     .badge-options {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 10px;
+    }
+
+    .badge-options.pair {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .badge-secondary {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: start;
+      gap: 18px;
     }
 
     .badge-option {
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: center;
-      gap: 8px;
-      min-height: 76px;
-      padding: 10px 8px;
+      justify-content: space-between;
+      gap: 6px;
+      min-width: 0;
+      padding: 10px 8px 8px;
       border: 1px solid var(--line);
       border-radius: 14px;
       background: rgba(255,255,255,.72);
       text-align: center;
+    }
+
+    .badge-link {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      width: 100%;
+      min-height: 56px;
       text-decoration: none;
     }
 
-    .badge-option:hover,
-    .badge-option:focus-visible {
-      border-color: var(--muted);
+    .badge-link:hover span, .badge-link:focus-visible span {
+      text-decoration: underline;
+      color: var(--text);
     }
 
-    .badge-option img {
+    .badge-link img {
       display: block;
       max-width: 100%;
       height: auto;
     }
 
-    .badge-option span {
+    .badge-link span {
       font-size: .8rem;
       line-height: 1.35;
       color: var(--muted);
     }
 
-    .download strong {
-      display: block;
-      margin-bottom: 2px;
+    .badge-legacy {
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
     }
 
-    .download span {
-      color: var(--muted);
-      font-size: .92rem;
+    .badge-legacy summary {
+      cursor: pointer;
+      margin: 0;
+    }
+
+    .badge-legacy[open] summary {
+      margin-bottom: 12px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+      border: 0;
     }
 
     .footer {
@@ -296,13 +425,18 @@
         padding: 22px;
       }
 
-      .downloads {
-        gap: 10px;
+      .badge-options, .badge-secondary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .badge-secondary {
+        grid-template-columns: 1fr;
+        gap: 0;
       }
     }
 
     @media (max-width: 360px) {
-      .badge-options {
+      .badge-options, .badge-options.pair, .logo-options {
         grid-template-columns: 1fr;
       }
     }
@@ -372,82 +506,136 @@ TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
         </div>
       </section>
 
-      <aside class="section">
-        <h2>Logo a odznaky</h2>
-		<p>
-          <img src="https://www.wtfpl.cz/img/WTFPL_logo.svg" width="100" alt="logo WTFPL">
-        </p>
-		<!-- <img src="https://www.wtfpl.cz/img/WTFPL_logo.svg" width="100" alt="logo WTFPL"> -->
-        <div class="downloads">
-          <a class="download" href="https://www.wtfpl.cz/img/WTFPL_logo.svg">
-            <div>
-              <strong>Stáhnout logo v SVG</strong>
-              <span>Nejlepší volba pro web a tisk</span>
+      <aside class="section" id="loga">
+        <h2>Logo</h2>
+        <p>Černá a bílá varianta na průhledném pozadí.</p>
+        <div class="logo-options">
+          <div class="logo-option">
+            <div class="logo-preview">
+              <img src="img/WTFPL_logo.svg" width="100" alt="Černé logo WTFPL">
             </div>
-            <span>→</span>
-          </a>
-		  
-		  <a class="download" href="https://www.wtfpl.cz/img/WTFPL_logo_alpha.png">
-            <div>
-              <strong>Stáhnout logo v PNG</strong>
-              <span>Když nemůžete použít SVG</span>
+            <strong>Černé logo</strong>
+            <div class="logo-actions">
+              <a href="img/WTFPL_logo.svg" download aria-label="Stáhnout černé logo SVG">SVG</a>
+              <a href="img/WTFPL_logo_alpha.png" download aria-label="Stáhnout černé logo PNG">PNG</a>
             </div>
-            <span>→</span>
-          </a>
-
-        </div>
-
-        <div class="badge-group">
-          <h3>Černobílé odznaky (SVG)</h3>
-          <div class="badge-options">
-            <a class="badge-option" href="img/WTFPL_badge_bw_square.svg" download aria-label="Stáhnout černobílý hranatý odznak SVG, 108 × 32 px">
-              <img src="img/WTFPL_badge_bw_square.svg" width="108" height="32" alt="">
-              <span>Hranatý · 108 × 32</span>
-            </a>
-            <a class="badge-option" href="img/WTFPL_badge_bw_rounded.svg" download aria-label="Stáhnout černobílý zaoblený odznak SVG, 108 × 32 px">
-              <img src="img/WTFPL_badge_bw_rounded.svg" width="108" height="32" alt="">
-              <span>Zaoblený · 108 × 32</span>
-            </a>
-            <a class="badge-option" href="img/WTFPL_badge_bw_compact_square.svg" download aria-label="Stáhnout černobílý kompaktní hranatý odznak SVG, 86 × 22 px">
-              <img src="img/WTFPL_badge_bw_compact_square.svg" width="86" height="22" alt="">
-              <span>Hranatý · 86 × 22</span>
-            </a>
-            <a class="badge-option" href="img/WTFPL_badge_bw_compact_rounded.svg" download aria-label="Stáhnout černobílý kompaktní zaoblený odznak SVG, 86 × 22 px">
-              <img src="img/WTFPL_badge_bw_compact_rounded.svg" width="86" height="22" alt="">
-              <span>Zaoblený · 86 × 22</span>
-            </a>
           </div>
-        </div>
-
-        <div class="badge-group">
-          <h3>Žlutočerné odznaky (SVG)</h3>
-          <div class="badge-options">
-            <a class="badge-option" href="img/WTFPL_badge_square.svg" download aria-label="Stáhnout žlutočerný hranatý odznak SVG, 86 × 22 px">
-              <img src="img/WTFPL_badge_square.svg" width="86" height="22" alt="">
-              <span>Hranatý · 86 × 22</span>
-            </a>
-            <a class="badge-option" href="img/WTFPL_badge_rounded.svg" download aria-label="Stáhnout žlutočerný zaoblený odznak SVG, 86 × 22 px">
-              <img src="img/WTFPL_badge_rounded.svg" width="86" height="22" alt="">
-              <span>Zaoblený · 86 × 22</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="badge-group">
-          <h3>Původní odznaky (PNG)</h3>
-          <div class="badge-options">
-            <a class="badge-option" href="img/WTFPL_badge_1.png" download aria-label="Stáhnout původní velký odznak PNG, 88 × 31 px">
-              <img src="img/WTFPL_badge_1.png" width="88" height="31" alt="">
-              <span>Velký · 88 × 31</span>
-            </a>
-            <a class="badge-option" href="img/WTFPL_badge_2.png" download aria-label="Stáhnout původní malý odznak PNG, 80 × 15 px">
-              <img src="img/WTFPL_badge_2.png" width="80" height="15" alt="">
-              <span>Malý · 80 × 15</span>
-            </a>
+          <div class="logo-option">
+            <div class="logo-preview dark">
+              <img src="img/WTFPL_logo_white.svg" width="100" alt="Bílé logo WTFPL">
+            </div>
+            <strong>Bílé logo</strong>
+            <div class="logo-actions">
+              <a href="img/WTFPL_logo_white.svg" download aria-label="Stáhnout bílé logo SVG">SVG</a>
+              <a href="img/WTFPL_logo_white.png" download aria-label="Stáhnout bílé logo PNG">PNG</a>
+            </div>
           </div>
         </div>
       </aside>
     </div>
+
+    <section class="wrap section badge-library" id="odznaky">
+      <h2>Odznaky</h2>
+      <p>Kliknutím na odznak jej stáhnete. Tlačítka HTML a Markdown zkopírují kód pro vložení.</p>
+      <div class="badge-group">
+        <h3>Černobílé odznaky (SVG)</h3>
+        <div class="badge-options">
+            <div class="badge-option" data-badge="WTFPL_badge_bw_square.svg" data-width="108" data-height="32">
+              <a class="badge-link" href="img/WTFPL_badge_bw_square.svg" download aria-label="Stáhnout černobílý hranatý odznak SVG, 108 × 32 px">
+                <img src="img/WTFPL_badge_bw_square.svg" width="108" height="32" alt="">
+                <span>Hranatý · 108 × 32</span>
+              </a>
+              <div class="copy-actions" hidden>
+                <button type="button" data-copy="html" aria-label="Zkopírovat HTML pro černobílý hranatý odznak">HTML</button>
+                <button type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro černobílý hranatý odznak">Markdown</button>
+              </div>
+            </div>
+            <div class="badge-option" data-badge="WTFPL_badge_bw_rounded.svg" data-width="108" data-height="32">
+              <a class="badge-link" href="img/WTFPL_badge_bw_rounded.svg" download aria-label="Stáhnout černobílý zaoblený odznak SVG, 108 × 32 px">
+                <img src="img/WTFPL_badge_bw_rounded.svg" width="108" height="32" alt="">
+                <span>Zaoblený · 108 × 32</span>
+              </a>
+              <div class="copy-actions" hidden>
+                <button type="button" data-copy="html" aria-label="Zkopírovat HTML pro černobílý zaoblený odznak">HTML</button>
+                <button type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro černobílý zaoblený odznak">Markdown</button>
+              </div>
+            </div>
+            <div class="badge-option" data-badge="WTFPL_badge_bw_compact_square.svg" data-width="86" data-height="22">
+              <a class="badge-link" href="img/WTFPL_badge_bw_compact_square.svg" download aria-label="Stáhnout černobílý kompaktní hranatý odznak SVG, 86 × 22 px">
+                <img src="img/WTFPL_badge_bw_compact_square.svg" width="86" height="22" alt="">
+                <span>Hranatý · 86 × 22</span>
+              </a>
+              <div class="copy-actions" hidden>
+                <button type="button" data-copy="html" aria-label="Zkopírovat HTML pro černobílý kompaktní hranatý odznak">HTML</button>
+                <button type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro černobílý kompaktní hranatý odznak">Markdown</button>
+              </div>
+            </div>
+            <div class="badge-option" data-badge="WTFPL_badge_bw_compact_rounded.svg" data-width="86" data-height="22">
+              <a class="badge-link" href="img/WTFPL_badge_bw_compact_rounded.svg" download aria-label="Stáhnout černobílý kompaktní zaoblený odznak SVG, 86 × 22 px">
+                <img src="img/WTFPL_badge_bw_compact_rounded.svg" width="86" height="22" alt="">
+                <span>Zaoblený · 86 × 22</span>
+              </a>
+              <div class="copy-actions" hidden>
+                <button type="button" data-copy="html" aria-label="Zkopírovat HTML pro černobílý kompaktní zaoblený odznak">HTML</button>
+                <button type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro černobílý kompaktní zaoblený odznak">Markdown</button>
+              </div>
+            </div>
+        </div>
+      </div>
+      <div class="badge-secondary">
+        <div class="badge-group">
+          <h3>Žlutočerné odznaky (SVG)</h3>
+          <div class="badge-options pair">
+            <div class="badge-option" data-badge="WTFPL_badge_square.svg" data-width="86" data-height="22">
+              <a class="badge-link" href="img/WTFPL_badge_square.svg" download aria-label="Stáhnout žlutočerný hranatý odznak SVG, 86 × 22 px">
+                <img src="img/WTFPL_badge_square.svg" width="86" height="22" alt="">
+                <span>Hranatý · 86 × 22</span>
+              </a>
+              <div class="copy-actions" hidden>
+                <button type="button" data-copy="html" aria-label="Zkopírovat HTML pro žlutočerný hranatý odznak">HTML</button>
+                <button type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro žlutočerný hranatý odznak">Markdown</button>
+              </div>
+            </div>
+            <div class="badge-option" data-badge="WTFPL_badge_rounded.svg" data-width="86" data-height="22">
+              <a class="badge-link" href="img/WTFPL_badge_rounded.svg" download aria-label="Stáhnout žlutočerný zaoblený odznak SVG, 86 × 22 px">
+                <img src="img/WTFPL_badge_rounded.svg" width="86" height="22" alt="">
+                <span>Zaoblený · 86 × 22</span>
+              </a>
+              <div class="copy-actions" hidden>
+                <button type="button" data-copy="html" aria-label="Zkopírovat HTML pro žlutočerný zaoblený odznak">HTML</button>
+                <button type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro žlutočerný zaoblený odznak">Markdown</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <details class="badge-group badge-legacy">
+          <summary>Původní odznaky (PNG)</summary>
+          <div class="badge-options pair">
+            <div class="badge-option" data-badge="WTFPL_badge_1.png" data-width="88" data-height="31">
+              <a class="badge-link" href="img/WTFPL_badge_1.png" download aria-label="Stáhnout původní velký odznak PNG, 88 × 31 px">
+                <img src="img/WTFPL_badge_1.png" width="88" height="31" alt="">
+                <span>Velký · 88 × 31</span>
+              </a>
+              <div class="copy-actions" hidden>
+                <button type="button" data-copy="html" aria-label="Zkopírovat HTML pro původní velký odznak">HTML</button>
+                <button type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro původní velký odznak">Markdown</button>
+              </div>
+            </div>
+            <div class="badge-option" data-badge="WTFPL_badge_2.png" data-width="80" data-height="15">
+              <a class="badge-link" href="img/WTFPL_badge_2.png" download aria-label="Stáhnout původní malý odznak PNG, 80 × 15 px">
+                <img src="img/WTFPL_badge_2.png" width="80" height="15" alt="">
+                <span>Malý · 80 × 15</span>
+              </a>
+              <div class="copy-actions" hidden>
+                <button type="button" data-copy="html" aria-label="Zkopírovat HTML pro původní malý odznak">HTML</button>
+                <button type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro původní malý odznak">Markdown</button>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+      <span class="sr-only" role="status" id="copy-status"></span>
+    </section>
 
     <div class="wrap">
       <footer class="footer">
@@ -457,5 +645,66 @@ TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
       </footer>
     </div>
   </main>
+  <script>
+    (() => {
+      const library = document.getElementById('odznaky');
+      const status = document.getElementById('copy-status');
+      const timers = new WeakMap();
+      library.querySelectorAll('.copy-actions').forEach(actions => { actions.hidden = false; });
+
+      async function copyText(value) {
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(value);
+            return;
+          }
+        } catch (error) {
+          // Fallback for browsers where the Clipboard API is unavailable or denied.
+        }
+        const field = document.createElement('textarea');
+        field.value = value;
+        field.readOnly = true;
+        field.style.cssText = 'position:fixed;left:0;top:0;opacity:0';
+        document.body.appendChild(field);
+        field.select();
+        let copied = false;
+        try {
+          copied = document.execCommand('copy');
+        } finally {
+          field.remove();
+        }
+        if (!copied) throw new Error('Clipboard unavailable');
+      }
+
+      library.addEventListener('click', async event => {
+        const button = event.target.closest('button[data-copy]');
+        if (!button) return;
+        const badge = button.closest('[data-badge]');
+        const site = 'https://wtfpl.cz/';
+        const image = site + 'img/' + badge.dataset.badge;
+        const format = button.dataset.copy;
+        const snippet = format === 'html'
+          ? '<a href="' + site + '"><img src="' + image + '" width="' + badge.dataset.width + '" height="' + badge.dataset.height + '" alt="WTFPL"></a>'
+          : '[![WTFPL](' + image + ')](' + site + ')';
+        const label = format === 'html' ? 'HTML' : 'Markdown';
+
+        try {
+          await copyText(snippet);
+          button.focus();
+          clearTimeout(timers.get(button));
+          button.textContent = 'Hotovo';
+          button.dataset.copied = 'true';
+          status.textContent = 'Kód ' + label + ' je zkopírovaný.';
+          timers.set(button, setTimeout(() => {
+            button.textContent = label;
+            delete button.dataset.copied;
+            status.textContent = '';
+          }, 1800));
+        } catch (error) {
+          window.prompt('Zkopírujte kód ' + label + ':', snippet);
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

@@ -23,18 +23,37 @@ Autorem první verze je Banlu Kemiyatorn, autorem druhé verze z prosince 2004 j
 
 ## Loga a odznaky
 
-| Soubor | Formát |
-| --- | --- |
-| [Logo WTFPL](https://wtfpl.cz/img/WTFPL_logo.svg) | SVG |
-| [Logo WTFPL s průhledným pozadím](https://wtfpl.cz/img/WTFPL_logo_alpha.png) | PNG |
-| [![Černobílý hranatý odznak WTFPL](img/WTFPL_badge_bw_square.svg) – černobílý hranatý (108 × 32)](https://wtfpl.cz/img/WTFPL_badge_bw_square.svg) | SVG |
-| [![Černobílý zaoblený odznak WTFPL](img/WTFPL_badge_bw_rounded.svg) – černobílý zaoblený (108 × 32)](https://wtfpl.cz/img/WTFPL_badge_bw_rounded.svg) | SVG |
-| [![Černobílý kompaktní hranatý odznak WTFPL](img/WTFPL_badge_bw_compact_square.svg) – černobílý kompaktní hranatý (86 × 22)](https://wtfpl.cz/img/WTFPL_badge_bw_compact_square.svg) | SVG |
-| [![Černobílý kompaktní zaoblený odznak WTFPL](img/WTFPL_badge_bw_compact_rounded.svg) – černobílý kompaktní zaoblený (86 × 22)](https://wtfpl.cz/img/WTFPL_badge_bw_compact_rounded.svg) | SVG |
-| [![Žlutočerný hranatý odznak WTFPL](img/WTFPL_badge_square.svg) – žlutočerný hranatý (86 × 22)](https://wtfpl.cz/img/WTFPL_badge_square.svg) | SVG |
-| [![Žlutočerný zaoblený odznak WTFPL](img/WTFPL_badge_rounded.svg) – žlutočerný zaoblený (86 × 22)](https://wtfpl.cz/img/WTFPL_badge_rounded.svg) | SVG |
-| [![Původní velký odznak WTFPL](img/WTFPL_badge_1.png) – původní velký (88 × 31)](https://wtfpl.cz/img/WTFPL_badge_1.png) | PNG |
-| [![Původní malý odznak WTFPL](img/WTFPL_badge_2.png) – původní malý (80 × 15)](https://wtfpl.cz/img/WTFPL_badge_2.png) | PNG |
+### Loga
+
+Obě barevné varianty mají průhledné pozadí.
+
+| Varianta | SVG | PNG |
+| --- | --- | --- |
+| Černé logo | [SVG](https://wtfpl.cz/img/WTFPL_logo.svg) | [PNG](https://wtfpl.cz/img/WTFPL_logo_alpha.png) |
+| Bílé logo | [SVG](https://wtfpl.cz/img/WTFPL_logo_white.svg) | [PNG](https://wtfpl.cz/img/WTFPL_logo_white.png) |
+
+### Odznaky
+
+| Náhled | Varianta | Formát |
+| --- | --- | --- |
+| [![černobílý hranatý odznak WTFPL](img/WTFPL_badge_bw_square.svg)](https://wtfpl.cz/img/WTFPL_badge_bw_square.svg) | Černobílý hranatý (108 × 32) | SVG |
+| [![černobílý zaoblený odznak WTFPL](img/WTFPL_badge_bw_rounded.svg)](https://wtfpl.cz/img/WTFPL_badge_bw_rounded.svg) | Černobílý zaoblený (108 × 32) | SVG |
+| [![černobílý kompaktní hranatý odznak WTFPL](img/WTFPL_badge_bw_compact_square.svg)](https://wtfpl.cz/img/WTFPL_badge_bw_compact_square.svg) | Černobílý kompaktní hranatý (86 × 22) | SVG |
+| [![černobílý kompaktní zaoblený odznak WTFPL](img/WTFPL_badge_bw_compact_rounded.svg)](https://wtfpl.cz/img/WTFPL_badge_bw_compact_rounded.svg) | Černobílý kompaktní zaoblený (86 × 22) | SVG |
+| [![žlutočerný hranatý odznak WTFPL](img/WTFPL_badge_square.svg)](https://wtfpl.cz/img/WTFPL_badge_square.svg) | Žlutočerný hranatý (86 × 22) | SVG |
+| [![žlutočerný zaoblený odznak WTFPL](img/WTFPL_badge_rounded.svg)](https://wtfpl.cz/img/WTFPL_badge_rounded.svg) | Žlutočerný zaoblený (86 × 22) | SVG |
+
+<details>
+<summary>Původní odznaky (PNG)</summary>
+
+| Náhled | Velikost | Stažení |
+| --- | --- | --- |
+| ![Velký odznak](img/WTFPL_badge_1.png) | 88 × 31 | [PNG](https://wtfpl.cz/img/WTFPL_badge_1.png) |
+| ![Malý odznak](img/WTFPL_badge_2.png) | 80 × 15 | [PNG](https://wtfpl.cz/img/WTFPL_badge_2.png) |
+
+</details>
+
+Na [WTFPL.cz – Odznaky](https://wtfpl.cz/#odznaky) si můžete u každého odznaku přímo zkopírovat kód pro vložení v HTML nebo Markdownu.
 
 ## O projektu
 
