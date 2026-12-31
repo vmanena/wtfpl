@@ -78,9 +78,10 @@
     }
 
     .license-heading {
-      display: flex;
+      display: grid;
+      grid-template-columns: auto 1fr;
       align-items: center;
-      gap: 16px;
+      column-gap: 16px;
       margin-bottom: 16px;
     }
 
@@ -91,6 +92,7 @@
     }
 
     .license-heading .tagline {
+      grid-column: 1 / -1;
       margin: 5px 0 0;
       font-weight: 650;
       color: var(--muted);
@@ -544,10 +546,8 @@
       <section class="section license-card" id="text-licence" aria-labelledby="page-title">
         <header class="license-heading">
           <img src="img/WTFPL_logo.svg" width="56" alt="">
-          <div>
-            <h1 id="page-title">WTFPL</h1>
-            <p class="tagline">Licence, která nic nekomplikuje.</p>
-          </div>
+          <h1 id="page-title">WTFPL</h1>
+          <p class="tagline">Licence, která nic nekomplikuje.</p>
         </header>
         <p class="lead">Dílo pod licencí WTFPL můžete používat, kopírovat, upravovat, šířit i komerčně využívat. Licence sama nevyžaduje uvedení autora ani další svolení.</p>
         <h2 class="sr-only">Úplné znění licence WTFPL</h2>
