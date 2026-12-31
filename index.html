@@ -84,6 +84,16 @@
 
     .license-heading h1 { font-size: var(--title-size); }
 
+    .license-heading h1 button {
+      all: unset;
+      cursor: pointer;
+    }
+
+    .license-heading h1 button:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 3px;
+    }
+
     .license-heading img {
       display: block;
       width: var(--title-size);
@@ -546,7 +556,7 @@
         <header class="license-heading">
           <img src="img/WTFPL_logo.svg" width="56" alt="">
           <h1 id="page-title">WTFPL</h1>
-          <p class="tagline">Licence, která nic nekomplikuje.</p>
+          <p class="tagline" aria-live="polite" aria-atomic="true">Licence, která nic nekomplikuje.</p>
         </header>
         <p class="lead">Dílo pod licencí WTFPL můžete používat, kopírovat, upravovat, šířit i komerčně využívat. Licence sama nevyžaduje uvedení autora ani další svolení.</p>
         <h2 class="sr-only">Úplné znění licence WTFPL</h2>
@@ -744,6 +754,37 @@
     </div>
   </main>
   <script>
+    (() => {
+      const title = document.getElementById('page-title');
+      const slogan = document.querySelector('.license-heading .tagline');
+      const original = slogan.textContent;
+      const lines = [
+        'Ano, i na tohle smíte kliknout.',
+        'Kliknutím jste nesouhlasili vůbec s ničím.',
+        'Právní oddělení má dnes volno.',
+        'Tímto kliknutím jste nezískali žádné další povinnosti.',
+        'Klidně klikněte znovu. Můžete.',
+        'Cookies nemáme. Dejte si vlastní.',
+        'Ani tohle nemusíte číst.'
+      ];
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = title.textContent;
+      title.replaceChildren(button);
+      let remaining = [];
+      let last;
+      let timer;
+      button.addEventListener('click', () => {
+        if (!remaining.length) remaining = lines.slice();
+        const choices = remaining.filter(line => line !== last);
+        last = choices[Math.floor(Math.random() * choices.length)];
+        remaining.splice(remaining.indexOf(last), 1);
+        slogan.textContent = last;
+        clearTimeout(timer);
+        timer = setTimeout(() => { slogan.textContent = original; }, 4000);
+      });
+    })();
+
     (() => {
       const library = document.getElementById('odznaky');
       const status = document.getElementById('copy-status');
