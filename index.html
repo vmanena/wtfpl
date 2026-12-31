@@ -395,6 +395,29 @@
 
     .footer p { margin: 0; }
 
+    .footer-support {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px 18px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      border: 1px solid rgba(232,197,43,.55);
+      border-radius: 14px;
+      background: #fff9df;
+      color: var(--text);
+    }
+
+    .footer-support p { flex: 1 1 240px; }
+    .footer-support .button { flex: 0 0 auto; gap: 8px; }
+    .footer-support .button:hover { background: #ffcd1b; }
+    .coffee-icon { width: 20px; height: 20px; flex: none; }
+    @media (max-width: 480px) {
+      .footer-support .button { width: 100%; }
+    }
+
+
     .extra-info { margin-top: 18px; }
     .markdown blockquote { margin: 12px 0; padding: 8px 14px; border-left: 3px solid #ffda38; background: #fffdf2; }
     .markdown blockquote p { margin: 0; }
@@ -643,8 +666,18 @@
 
     <div class="wrap">
       <footer class="footer">
+        <div class="footer-support">
+          <p><strong>Pomáhá vám WTFPL.cz?</strong><br>Podpořte jeho provoz a rozvoj.</p>
+          <a class="button primary" href="https://buymeacoffee.com/vmanena" aria-label="Kupte mi kafe na Buy Me a Coffee">
+            <svg class="coffee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z"/>
+              <path d="M17 9h2a3 3 0 0 1 0 6h-2M3 22h17M8 3v2m5-2v2"/>
+            </svg>
+            Kupte mi kafe
+          </a>
+        </div>
         <p>
-          Stránku vytvořil a provozuje <a href="https://manena.info">Václav Maněna</a>. Pokud chcete podpořit provoz, <a href="https://buymeacoffee.com/vmanena">kupte mu kafe</a>. Vznikla díky nápadu a podpoře <a href="https://www.sskola.cz">Jindry Zdráhala</a>.
+          Stránku vytvořil a provozuje <a href="https://manena.info">Václav Maněna</a>. Vznikla díky nápadu a podpoře <a href="https://www.sskola.cz">Jindry Zdráhala</a>.
 		</p>
       </footer>
     </div>
