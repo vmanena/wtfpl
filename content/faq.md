@@ -18,6 +18,12 @@ Navíc se jazyk mění. Z vlastní zkušenosti vím, že řada mladých lidí po
 
 Pokud vám i přesto původní formulace připadá příliš ostrá, klidně při výuce použijte mírnější český překlad: **Dělej si, co sakra chceš.** Své dílo přitom můžete označit jako WTFPL s odkazem na původní znění licence.
 
+### Můžu licenci WTFPL přeložit do češtiny?
+
+Ano. Pokud ale chcete vlastní překlad používat jako licenci, doporučuji dát mu jiný název. [Původní znění WTFPL](https://www.wtfpl.net/about/) totiž u upravených verzí vyžaduje změnu názvu. O překladech se výslovně nezmiňuje.
+
+Já bych u svého díla nechal [anglický originál](https://wtfpl.cz/license.txt) a pro snazší pochopení přidal odkaz na [český překlad na Wikipedii](https://cs.wikipedia.org/wiki/WTFPL).
+
 ### Musím uvádět autora?
 
 WTFPL sama uvedení autora nepožaduje. Podle [§ 11 českého autorského zákona](https://e-sbirka.gov.cz/sb/2000/121?odkazId=37282743) má autor právo rozhodnout, zda a jak má být jeho autorství uváděno, pokud je to při daném užití obvyklé. Svého práva na autorství se sice nemůže vzdát, může ale rozhodnout, že uvedení svého jména nevyžaduje.
