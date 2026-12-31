@@ -1,6 +1,6 @@
 # WTFPL.cz
 
-[![WTFPL](img/WTFPL_badge_1.png)](https://wtfpl.cz/)
+[![WTFPL](img/WTFPL_badge_square.svg)](https://wtfpl.cz/)
 
 **Licence, která nic nekomplikuje.**
 
@@ -27,6 +27,8 @@ Autorem první verze je Banlu Kemiyatorn, autorem druhé verze z prosince 2004 j
 | --- | --- |
 | [Logo WTFPL](https://wtfpl.cz/img/WTFPL_logo.svg) | SVG |
 | [Logo WTFPL s průhledným pozadím](https://wtfpl.cz/img/WTFPL_logo_alpha.png) | PNG |
+| [![Hranatý odznak WTFPL](img/WTFPL_badge_square.svg) – hranatý odznak](https://wtfpl.cz/img/WTFPL_badge_square.svg) | SVG |
+| [![Zaoblený odznak WTFPL](img/WTFPL_badge_rounded.svg) – zaoblený odznak](https://wtfpl.cz/img/WTFPL_badge_rounded.svg) | SVG |
 | [Velký odznak WTFPL](https://wtfpl.cz/img/WTFPL_badge_1.png) | PNG |
 | [Malý odznak WTFPL](https://wtfpl.cz/img/WTFPL_badge_2.png) | PNG |
 
