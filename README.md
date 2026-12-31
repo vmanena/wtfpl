@@ -58,6 +58,10 @@ Příklad pro Markdown:
 
 Adresy současných SVG a PNG odznaků ve složce `embed/` jsou určené k přímému odkazování. Nové varianty přidáváme pod novými názvy. Chcete-li být nezávislí i na dostupnosti GitHubu, stáhněte si odznak do vlastního projektu a odkažte na místní soubor.
 
+## Licence
+
+I samotný web WTFPL.cz, jeho zdrojový kód a materiály v tomto repozitáři jsou dostupné pod licencí [WTFPL verze 2](LICENSE).
+
 ## O projektu
 
 Stránku vytvořil a provozuje [Václav Maněna](https://manena.info/). Vznikla díky nápadu a podpoře [Jindry Zdráhala](https://www.sskola.cz/).
