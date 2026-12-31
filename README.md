@@ -35,20 +35,20 @@ Obě barevné varianty mají průhledné pozadí.
 
 ### Odznaky
 
-| Náhled | Varianta | Formát |
-| --- | --- | --- |
-| [![černobílý hranatý odznak WTFPL](img/WTFPL_badge_bw_square.svg)](https://wtfpl.cz/img/WTFPL_badge_bw_square.svg) | Černobílý hranatý (108 × 32) | SVG |
-| [![černobílý zaoblený odznak WTFPL](img/WTFPL_badge_bw_rounded.svg)](https://wtfpl.cz/img/WTFPL_badge_bw_rounded.svg) | Černobílý zaoblený (108 × 32) | SVG |
-| [![černobílý kompaktní hranatý odznak WTFPL](img/WTFPL_badge_bw_compact_square.svg)](https://wtfpl.cz/img/WTFPL_badge_bw_compact_square.svg) | Černobílý kompaktní hranatý (86 × 22) | SVG |
-| [![černobílý kompaktní zaoblený odznak WTFPL](img/WTFPL_badge_bw_compact_rounded.svg)](https://wtfpl.cz/img/WTFPL_badge_bw_compact_rounded.svg) | Černobílý kompaktní zaoblený (86 × 22) | SVG |
-| [![žlutočerný hranatý odznak WTFPL](img/WTFPL_badge_square.svg)](https://wtfpl.cz/img/WTFPL_badge_square.svg) | Žlutočerný hranatý (86 × 22) | SVG |
-| [![žlutočerný zaoblený odznak WTFPL](img/WTFPL_badge_rounded.svg)](https://wtfpl.cz/img/WTFPL_badge_rounded.svg) | Žlutočerný zaoblený (86 × 22) | SVG |
+| Náhled | Varianta | SVG | PNG |
+| --- | --- | --- | --- |
+| [![černobílý hranatý odznak WTFPL](img/WTFPL_badge_bw_square.svg)](https://wtfpl.cz/img/WTFPL_badge_bw_square.svg) | Černobílý hranatý (108 × 32) | [SVG](https://wtfpl.cz/img/WTFPL_badge_bw_square.svg) | [PNG](https://wtfpl.cz/img/WTFPL_badge_bw_square.png) |
+| [![černobílý zaoblený odznak WTFPL](img/WTFPL_badge_bw_rounded.svg)](https://wtfpl.cz/img/WTFPL_badge_bw_rounded.svg) | Černobílý zaoblený (108 × 32) | [SVG](https://wtfpl.cz/img/WTFPL_badge_bw_rounded.svg) | [PNG](https://wtfpl.cz/img/WTFPL_badge_bw_rounded.png) |
+| [![černobílý kompaktní hranatý odznak WTFPL](img/WTFPL_badge_bw_compact_square.svg)](https://wtfpl.cz/img/WTFPL_badge_bw_compact_square.svg) | Černobílý kompaktní hranatý (86 × 22) | [SVG](https://wtfpl.cz/img/WTFPL_badge_bw_compact_square.svg) | [PNG](https://wtfpl.cz/img/WTFPL_badge_bw_compact_square.png) |
+| [![černobílý kompaktní zaoblený odznak WTFPL](img/WTFPL_badge_bw_compact_rounded.svg)](https://wtfpl.cz/img/WTFPL_badge_bw_compact_rounded.svg) | Černobílý kompaktní zaoblený (86 × 22) | [SVG](https://wtfpl.cz/img/WTFPL_badge_bw_compact_rounded.svg) | [PNG](https://wtfpl.cz/img/WTFPL_badge_bw_compact_rounded.png) |
+| [![žlutočerný hranatý odznak WTFPL](img/WTFPL_badge_square.svg)](https://wtfpl.cz/img/WTFPL_badge_square.svg) | Žlutočerný hranatý (86 × 22) | [SVG](https://wtfpl.cz/img/WTFPL_badge_square.svg) | [PNG](https://wtfpl.cz/img/WTFPL_badge_square.png) |
+| [![žlutočerný zaoblený odznak WTFPL](img/WTFPL_badge_rounded.svg)](https://wtfpl.cz/img/WTFPL_badge_rounded.svg) | Žlutočerný zaoblený (86 × 22) | [SVG](https://wtfpl.cz/img/WTFPL_badge_rounded.svg) | [PNG](https://wtfpl.cz/img/WTFPL_badge_rounded.png) |
 
 Na [WTFPL.cz – Odznaky](https://wtfpl.cz/#odznaky) si můžete u každého odznaku přímo zkopírovat kód pro vložení v HTML nebo Markdownu.
 
 ### Vkládání odznaků do vlastních projektů
 
-Složka [`embed/`](embed/) obsahuje veřejné kopie odznaků (včetně starších variant) určené k přímému odkazování z webů, README a dalších projektů. Kopírované HTML a Markdown na WTFPL.cz využívají právě tyto soubory na GitHubu, nezávisle na struktuře webu a jeho FTP hostingu.
+Složka [`embed/`](embed/) obsahuje veřejné kopie odznaků ve formátu SVG a PNG určené k přímému odkazování z webů, README a dalších projektů. Kopírované HTML a Markdown na WTFPL.cz využívají právě tyto soubory na GitHubu, nezávisle na struktuře webu a jeho FTP hostingu.
 
 Příklad pro Markdown:
 
@@ -56,7 +56,7 @@ Příklad pro Markdown:
 [![WTFPL](https://raw.githubusercontent.com/vmanena/wtfpl/main/embed/WTFPL_badge_bw_compact_square.svg)](https://wtfpl.cz/)
 ```
 
-Adresy souborů ve složce `embed/` zachováváme; existující soubory nepřejmenováváme ani nepřesouváme a nové varianty přidáváme pod novými názvy. Chcete-li být nezávislí i na dostupnosti GitHubu, stáhněte si odznak do vlastního projektu a odkažte na místní soubor.
+Adresy současných SVG a PNG odznaků ve složce `embed/` jsou určené k přímému odkazování. Nové varianty přidáváme pod novými názvy. Chcete-li být nezávislí i na dostupnosti GitHubu, stáhněte si odznak do vlastního projektu a odkažte na místní soubor.
 
 ## O projektu
 

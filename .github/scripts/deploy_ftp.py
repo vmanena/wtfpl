@@ -10,6 +10,8 @@ from uuid import uuid4
 
 ROOT = Path(__file__).resolve().parents[2] / 'dist'
 REMOTE_ROOT = '/www/wtfpl.cz'
+# Explicitly retired legacy badge files; no general-purpose remote deletion.
+RETIRED_IMAGES = ('WTFPL_badge_1.png', 'WTFPL_badge_2.png')
 
 
 def digest_file(path):
@@ -123,6 +125,22 @@ def test_write_access(ftp):
         print(f'WRITE TEST PASSED: {prefix or "site root"} (temporary files removed).', flush=True)
 
 
+def remove_retired_images(ftp):
+    # Only the two explicitly retired badges may be deleted. Refuse to delete
+    # a file if it is ever reintroduced in the build output.
+    for name in RETIRED_IMAGES:
+        if (ROOT / 'img' / name).exists():
+            raise RuntimeError(f'Retired asset unexpectedly present in build: {name}')
+    remote_names = {PurePosixPath(entry.rstrip('/')).name for entry in ftp.nlst('img')}
+    for name in RETIRED_IMAGES:
+        if name in remote_names:
+            ftp.delete('img/' + name)
+            print(f'RETIRED    img/{name}', flush=True)
+    remaining = {PurePosixPath(entry.rstrip('/')).name for entry in ftp.nlst('img')}
+    if remaining.intersection(RETIRED_IMAGES):
+        raise RuntimeError('Retired badge(s) remain on the hosting.')
+
+
 def main():
     parser = argparse.ArgumentParser()
     modes = parser.add_mutually_exclusive_group()
@@ -170,10 +188,11 @@ def main():
             return
 
         # All files in the original website are in the site root or its img directory.
-        # Assets first, index last. No remote directory mirroring or deleting old files.
+        # Assets first, index last. No remote directory mirroring.
         for path, name, expected in changes:
             upload(ftp, path, name, expected)
             print(f'PUBLISHED  {name}', flush=True)
+        remove_retired_images(ftp)
         print(f'Published and verified {len(changes)} changed file(s).')
 
 

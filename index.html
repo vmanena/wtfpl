@@ -253,10 +253,10 @@
     }
 
     .copy-actions {
-      grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+      grid-template-columns: minmax(0, .8fr) minmax(0, .8fr) minmax(0, 1.4fr);
     }
 
-    .logo-actions a, .copy-actions button {
+    .logo-actions a, .copy-actions a, .copy-actions button {
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -276,12 +276,13 @@
     }
 
     .logo-actions a:hover, .logo-actions a:focus-visible,
+    .copy-actions a:hover, .copy-actions a:focus-visible,
     .copy-actions button:hover, .copy-actions button:focus-visible {
       border-color: var(--muted);
       background: #f3f4f5;
     }
 
-    .copy-actions[hidden] { display: none; }
+    .copy-actions button[hidden] { display: none; }
 
     .copy-actions button[data-copied="true"] {
       background: #141414;
@@ -439,6 +440,11 @@
       }
     }
 
+    @media (max-width: 580px) {
+      .copy-actions { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); }
+      .copy-actions a { grid-column: 1 / -1; }
+    }
+
     @media (max-width: 480px) {
       .license-card { padding: 18px; }
       .license-heading img { width: 44px; }
@@ -528,7 +534,7 @@
 
     <section class="wrap section badge-library" id="odznaky">
       <h2>Odznaky</h2>
-      <p>Kliknutím odznak stáhnete. Tlačítka HTML a Markdown zkopírují kód s odkazem na obrázek z GitHubu.</p>
+      <p>Kliknutím na odznak stáhnete SVG, tlačítkem PNG rastrovou verzi. Tlačítka HTML a Markdown zkopírují kód pro vložení.</p>
       <div class="badge-groups">
         <div class="badge-group">
           <h3>Černobílé SVG · 108 × 32</h3>
@@ -538,9 +544,10 @@
                 <img src="img/WTFPL_badge_bw_square.svg" width="108" height="32" alt="">
                 <span>Hranatý</span>
               </a>
-              <div class="copy-actions" hidden>
-                <button type="button" data-copy="html" aria-label="Zkopírovat HTML pro černobílý hranatý odznak">HTML</button>
-                <button type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro černobílý hranatý odznak">Markdown</button>
+              <div class="copy-actions">
+                <a href="img/WTFPL_badge_bw_square.png" download aria-label="Stáhnout PNG – černobílý hranatý odznak, 108 × 32 px">PNG</a>
+                <button hidden type="button" data-copy="html" aria-label="Zkopírovat HTML pro černobílý hranatý odznak">HTML</button>
+                <button hidden type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro černobílý hranatý odznak">Markdown</button>
               </div>
             </div>
             <div class="badge-option" data-badge="WTFPL_badge_bw_rounded.svg" data-width="108" data-height="32">
@@ -548,9 +555,10 @@
                 <img src="img/WTFPL_badge_bw_rounded.svg" width="108" height="32" alt="">
                 <span>Zaoblený</span>
               </a>
-              <div class="copy-actions" hidden>
-                <button type="button" data-copy="html" aria-label="Zkopírovat HTML pro černobílý zaoblený odznak">HTML</button>
-                <button type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro černobílý zaoblený odznak">Markdown</button>
+              <div class="copy-actions">
+                <a href="img/WTFPL_badge_bw_rounded.png" download aria-label="Stáhnout PNG – černobílý zaoblený odznak, 108 × 32 px">PNG</a>
+                <button hidden type="button" data-copy="html" aria-label="Zkopírovat HTML pro černobílý zaoblený odznak">HTML</button>
+                <button hidden type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro černobílý zaoblený odznak">Markdown</button>
               </div>
             </div>
           </div>
@@ -563,9 +571,10 @@
                 <img src="img/WTFPL_badge_bw_compact_square.svg" width="86" height="22" alt="">
                 <span>Hranatý</span>
               </a>
-              <div class="copy-actions" hidden>
-                <button type="button" data-copy="html" aria-label="Zkopírovat HTML pro černobílý kompaktní hranatý odznak">HTML</button>
-                <button type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro černobílý kompaktní hranatý odznak">Markdown</button>
+              <div class="copy-actions">
+                <a href="img/WTFPL_badge_bw_compact_square.png" download aria-label="Stáhnout PNG – černobílý kompaktní hranatý odznak, 86 × 22 px">PNG</a>
+                <button hidden type="button" data-copy="html" aria-label="Zkopírovat HTML pro černobílý kompaktní hranatý odznak">HTML</button>
+                <button hidden type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro černobílý kompaktní hranatý odznak">Markdown</button>
               </div>
             </div>
             <div class="badge-option" data-badge="WTFPL_badge_bw_compact_rounded.svg" data-width="86" data-height="22">
@@ -573,9 +582,10 @@
                 <img src="img/WTFPL_badge_bw_compact_rounded.svg" width="86" height="22" alt="">
                 <span>Zaoblený</span>
               </a>
-              <div class="copy-actions" hidden>
-                <button type="button" data-copy="html" aria-label="Zkopírovat HTML pro černobílý kompaktní zaoblený odznak">HTML</button>
-                <button type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro černobílý kompaktní zaoblený odznak">Markdown</button>
+              <div class="copy-actions">
+                <a href="img/WTFPL_badge_bw_compact_rounded.png" download aria-label="Stáhnout PNG – černobílý kompaktní zaoblený odznak, 86 × 22 px">PNG</a>
+                <button hidden type="button" data-copy="html" aria-label="Zkopírovat HTML pro černobílý kompaktní zaoblený odznak">HTML</button>
+                <button hidden type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro černobílý kompaktní zaoblený odznak">Markdown</button>
               </div>
             </div>
           </div>
@@ -588,9 +598,10 @@
                 <img src="img/WTFPL_badge_square.svg" width="86" height="22" alt="">
                 <span>Hranatý</span>
               </a>
-              <div class="copy-actions" hidden>
-                <button type="button" data-copy="html" aria-label="Zkopírovat HTML pro žlutočerný hranatý odznak">HTML</button>
-                <button type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro žlutočerný hranatý odznak">Markdown</button>
+              <div class="copy-actions">
+                <a href="img/WTFPL_badge_square.png" download aria-label="Stáhnout PNG – žlutočerný hranatý odznak, 86 × 22 px">PNG</a>
+                <button hidden type="button" data-copy="html" aria-label="Zkopírovat HTML pro žlutočerný hranatý odznak">HTML</button>
+                <button hidden type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro žlutočerný hranatý odznak">Markdown</button>
               </div>
             </div>
             <div class="badge-option" data-badge="WTFPL_badge_rounded.svg" data-width="86" data-height="22">
@@ -598,9 +609,10 @@
                 <img src="img/WTFPL_badge_rounded.svg" width="86" height="22" alt="">
                 <span>Zaoblený</span>
               </a>
-              <div class="copy-actions" hidden>
-                <button type="button" data-copy="html" aria-label="Zkopírovat HTML pro žlutočerný zaoblený odznak">HTML</button>
-                <button type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro žlutočerný zaoblený odznak">Markdown</button>
+              <div class="copy-actions">
+                <a href="img/WTFPL_badge_rounded.png" download aria-label="Stáhnout PNG – žlutočerný zaoblený odznak, 86 × 22 px">PNG</a>
+                <button hidden type="button" data-copy="html" aria-label="Zkopírovat HTML pro žlutočerný zaoblený odznak">HTML</button>
+                <button hidden type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro žlutočerný zaoblený odznak">Markdown</button>
               </div>
             </div>
           </div>
@@ -648,7 +660,7 @@
       const library = document.getElementById('odznaky');
       const status = document.getElementById('copy-status');
       const timers = new WeakMap();
-      library.querySelectorAll('.copy-actions').forEach(actions => { actions.hidden = false; });
+      library.querySelectorAll('button[data-copy]').forEach(button => { button.hidden = false; });
 
       async function copyText(value) {
         try {
