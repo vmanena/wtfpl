@@ -1,3 +1,9 @@
+### K čemu je licence WTFPL dobrá?
+
+Mým hlavním cílem je motivovat ostatní učitele i další lidi k tvorbě a sdílení. Nejde mi přitom jen o to, aby své materiály zpřístupnili. Chci, aby je ostatní mohli co nejsvobodněji používat, upravovat podle svých potřeb a dál sdílet, aniž by museli pokaždé žádat autora o svolení.
+
+Snažím se jít příkladem vlastní tvorbou a zároveň nabídnout ostatním jednoduchý a osvědčený nástroj, který jim takové sdílení usnadní. Tím je právě licence WTFPL.
+
 ### Musím uvádět autora?
 
 WTFPL sama uvedení autora nepožaduje. Tím však nejsou dotčena práva, kterých se podle použitelného práva nelze vzdát.
