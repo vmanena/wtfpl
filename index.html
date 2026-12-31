@@ -505,7 +505,7 @@
 
     <section class="wrap section badge-library" id="odznaky">
       <h2>Odznaky</h2>
-      <p>Kliknutím na odznak jej stáhnete. Tlačítka HTML a Markdown zkopírují kód pro vložení.</p>
+      <p>Kliknutím na odznak jej stáhnete. Tlačítka HTML a Markdown zkopírují kód pro vložení s odkazem na veřejné kopie odznaků na GitHubu.</p>
       <div class="badge-group">
         <h3>Černobílé odznaky (SVG)</h3>
         <div class="badge-options">
@@ -698,7 +698,7 @@
         if (!button) return;
         const badge = button.closest('[data-badge]');
         const site = 'https://wtfpl.cz/';
-        const image = site + 'img/' + badge.dataset.badge;
+        const image = 'https://raw.githubusercontent.com/vmanena/wtfpl/main/embed/' + badge.dataset.badge;
         const format = button.dataset.copy;
         const snippet = format === 'html'
           ? '<a href="' + site + '"><img src="' + image + '" width="' + badge.dataset.width + '" height="' + badge.dataset.height + '" alt="WTFPL"></a>'

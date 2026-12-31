@@ -56,6 +56,18 @@ Obě barevné varianty mají průhledné pozadí.
 
 Na [WTFPL.cz – Odznaky](https://wtfpl.cz/#odznaky) si můžete u každého odznaku přímo zkopírovat kód pro vložení v HTML nebo Markdownu.
 
+### Vkládání odznaků do vlastních projektů
+
+Složka [`embed/`](embed/) obsahuje veřejné kopie všech odznaků určené k přímému odkazování z webů, README a dalších projektů. Kopírované HTML a Markdown na WTFPL.cz využívají právě tyto soubory na GitHubu, nezávisle na struktuře webu a jeho FTP hostingu.
+
+Příklad pro Markdown:
+
+```markdown
+[![WTFPL](https://raw.githubusercontent.com/vmanena/wtfpl/main/embed/WTFPL_badge_bw_compact_square.svg)](https://wtfpl.cz/)
+```
+
+Adresy souborů ve složce `embed/` zachováváme; existující soubory nepřejmenováváme ani nepřesouváme a nové varianty přidáváme pod novými názvy. Chcete-li být nezávislí i na dostupnosti GitHubu, stáhněte si odznak do vlastního projektu a odkažte na místní soubor.
+
 ## O projektu
 
 Stránku vytvořil a provozuje [Václav Maněna](https://manena.info/). Vznikla díky nápadu a podpoře [Jindry Zdráhala](https://www.sskola.cz/).
