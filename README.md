@@ -44,21 +44,11 @@ Obě barevné varianty mají průhledné pozadí.
 | [![žlutočerný hranatý odznak WTFPL](img/WTFPL_badge_square.svg)](https://wtfpl.cz/img/WTFPL_badge_square.svg) | Žlutočerný hranatý (86 × 22) | SVG |
 | [![žlutočerný zaoblený odznak WTFPL](img/WTFPL_badge_rounded.svg)](https://wtfpl.cz/img/WTFPL_badge_rounded.svg) | Žlutočerný zaoblený (86 × 22) | SVG |
 
-<details>
-<summary>Původní odznaky (PNG)</summary>
-
-| Náhled | Velikost | Stažení |
-| --- | --- | --- |
-| ![Velký odznak](img/WTFPL_badge_1.png) | 88 × 31 | [PNG](https://wtfpl.cz/img/WTFPL_badge_1.png) |
-| ![Malý odznak](img/WTFPL_badge_2.png) | 80 × 15 | [PNG](https://wtfpl.cz/img/WTFPL_badge_2.png) |
-
-</details>
-
 Na [WTFPL.cz – Odznaky](https://wtfpl.cz/#odznaky) si můžete u každého odznaku přímo zkopírovat kód pro vložení v HTML nebo Markdownu.
 
 ### Vkládání odznaků do vlastních projektů
 
-Složka [`embed/`](embed/) obsahuje veřejné kopie všech odznaků určené k přímému odkazování z webů, README a dalších projektů. Kopírované HTML a Markdown na WTFPL.cz využívají právě tyto soubory na GitHubu, nezávisle na struktuře webu a jeho FTP hostingu.
+Složka [`embed/`](embed/) obsahuje veřejné kopie odznaků (včetně starších variant) určené k přímému odkazování z webů, README a dalších projektů. Kopírované HTML a Markdown na WTFPL.cz využívají právě tyto soubory na GitHubu, nezávisle na struktuře webu a jeho FTP hostingu.
 
 Příklad pro Markdown:
 
