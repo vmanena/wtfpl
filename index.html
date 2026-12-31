@@ -302,7 +302,7 @@
 
     .badge-group { min-width: 0; }
 
-    .badge-group h3, .badge-legacy summary {
+    .badge-group h3 {
       font-size: .96rem;
       margin: 0 0 10px;
       font-weight: 650;
@@ -313,10 +313,6 @@
       display: grid;
       grid-template-columns: minmax(0, 1fr);
       gap: 10px;
-    }
-
-    .badge-legacy .badge-options {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .badge-option {
@@ -362,22 +358,6 @@
       color: var(--muted);
     }
 
-    .badge-legacy {
-      margin-top: 16px;
-      padding: 12px;
-      border: 1px solid var(--line);
-      border-radius: 14px;
-    }
-
-    .badge-legacy summary {
-      cursor: pointer;
-      margin: 0;
-    }
-
-    .badge-legacy[open] summary {
-      margin-bottom: 12px;
-    }
-
     .sr-only {
       position: absolute;
       width: 1px;
@@ -420,7 +400,6 @@
     @media (max-width: 480px) {
       .footer-support .button { width: 100%; }
     }
-
 
     .extra-info { margin-top: 18px; }
     .markdown blockquote { margin: 12px 0; padding: 8px 14px; border-left: 3px solid #ffda38; background: #fffdf2; }
@@ -470,7 +449,7 @@
     }
 
     @media (max-width: 360px) {
-      .badge-group .badge-options, .badge-legacy .badge-options, .logo-options {
+      .badge-group .badge-options, .logo-options {
         grid-template-columns: 1fr;
       }
     }
@@ -627,31 +606,6 @@
           </div>
         </div>
       </div>
-      <details class="badge-legacy">
-        <summary>Původní odznaky (PNG)</summary>
-        <div class="badge-options">
-          <div class="badge-option" data-badge="WTFPL_badge_1.png" data-width="88" data-height="31">
-            <a class="badge-link" href="img/WTFPL_badge_1.png" download aria-label="Stáhnout původní velký odznak PNG, 88 × 31 px">
-              <img src="img/WTFPL_badge_1.png" width="88" height="31" alt="">
-              <span>Velký · 88 × 31</span>
-            </a>
-            <div class="copy-actions" hidden>
-              <button type="button" data-copy="html" aria-label="Zkopírovat HTML pro původní velký odznak">HTML</button>
-              <button type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro původní velký odznak">Markdown</button>
-            </div>
-          </div>
-          <div class="badge-option" data-badge="WTFPL_badge_2.png" data-width="80" data-height="15">
-            <a class="badge-link" href="img/WTFPL_badge_2.png" download aria-label="Stáhnout původní malý odznak PNG, 80 × 15 px">
-              <img src="img/WTFPL_badge_2.png" width="80" height="15" alt="">
-              <span>Malý · 80 × 15</span>
-            </a>
-            <div class="copy-actions" hidden>
-              <button type="button" data-copy="html" aria-label="Zkopírovat HTML pro původní malý odznak">HTML</button>
-              <button type="button" data-copy="markdown" aria-label="Zkopírovat Markdown pro původní malý odznak">Markdown</button>
-            </div>
-          </div>
-        </div>
-      </details>
       <span class="sr-only" role="status" id="copy-status"></span>
     </section>
 
