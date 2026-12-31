@@ -20,7 +20,11 @@ Pokud vám i přesto původní formulace připadá příliš ostrá, klidně př
 
 ### Musím uvádět autora?
 
-WTFPL sama uvedení autora nepožaduje. Tím však nejsou dotčena práva, kterých se podle použitelného práva nelze vzdát.
+WTFPL sama uvedení autora nepožaduje. Podle [§ 11 českého autorského zákona](https://e-sbirka.gov.cz/sb/2000/121?odkazId=37282743) má autor právo rozhodnout, zda a jak má být jeho autorství uváděno, pokud je to při daném užití obvyklé. Svého práva na autorství se sice nemůže vzdát, může ale rozhodnout, že uvedení svého jména nevyžaduje.
+
+Zveřejněním díla pod licencí WTFPL autor dává najevo, že na uvedení svého jména netrvá. Chcete-li to u vlastního díla vyjádřit zcela jednoznačně, můžete připojit větu: „Uvedení mého jména při dalším užití díla nepožaduji.“
+
+To samozřejmě neznamená, že se můžete vydávat za autora cizího díla.
 
 ### Znamená licence WTFPL, že musím své materiály poskytovat zdarma?
 
