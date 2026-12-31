@@ -22,6 +22,10 @@ Pokud vám i přesto původní formulace připadá příliš ostrá, klidně př
 
 WTFPL sama uvedení autora nepožaduje. Tím však nejsou dotčena práva, kterých se podle použitelného práva nelze vzdát.
 
+### Znamená licence WTFPL, že musím své materiály poskytovat zdarma?
+
+Ne. Své materiály můžete prodávat i pod licencí WTFPL. Licence neurčuje, kolik má stát získání díla, ale co s ním mohou lidé dělat poté, co ho získají. Je však dobré počítat s tím, že ten, kdo od vás materiály získá, je může dál sdílet, třeba i zdarma.
+
 ### Mohu dílo prodávat nebo použít komerčně?
 
 Ano. Licence neklade omezení komerčního využití.
@@ -41,10 +45,6 @@ Ano, není omezena na software. Pro vlastní výukové materiály, texty nebo ob
 ### Je WTFPL totéž co CC0?
 
 Ne. Oba nástroje mají podobný cíl – umožnit co nejvolnější užití díla. WTFPL je velmi stručná licence; [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.cs) navíc výslovně řeší vzdání se práv v rozsahu dovoleném zákonem a náhradní licenci pro případy, kdy to není možné.
-
-### Obsahuje WTFPL ustanovení o záruce?
-
-Ne. Pokud je třeba výslovně omezit záruky, autor licence uvádí příklad dodatečného prohlášení v [oficiálním FAQ](https://www.wtfpl.net/faq/).
 
 ### Kdo licenci napsal?
 
