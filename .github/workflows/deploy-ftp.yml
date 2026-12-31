@@ -8,6 +8,11 @@ on:
         type: boolean
         default: false
         required: true
+      test_write:
+        description: 'Test writing and rename with temporary files only (do not select publish)'
+        type: boolean
+        default: false
+        required: true
 
 permissions:
   contents: read
@@ -32,9 +37,9 @@ jobs:
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
           FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
           PUBLISH: ${{ inputs.publish }}
+          TEST_WRITE: ${{ inputs.test_write }}
         run: |
-          if [ "$PUBLISH" = "true" ]; then
-            python3 .github/scripts/deploy_ftp.py --publish
-          else
-            python3 .github/scripts/deploy_ftp.py
-          fi
+          args=()
+          if [ "$PUBLISH" = "true" ]; then args+=(--publish); fi
+          if [ "$TEST_WRITE" = "true" ]; then args+=(--test-write); fi
+          python3 .github/scripts/deploy_ftp.py "${args[@]}"

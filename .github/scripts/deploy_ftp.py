@@ -3,6 +3,7 @@
 import argparse
 import ftplib
 import hashlib
+import io
 import os
 from pathlib import Path, PurePosixPath
 from uuid import uuid4
@@ -89,9 +90,43 @@ def upload(ftp, local, remote, expected):
         raise
 
 
+def test_write_access(ftp):
+    # Test the same create/verify/rename-over-existing/remove operations as deployment.
+    # Both names are random, contain no credentials, and are unrelated to the real site.
+    for prefix in ('', 'img/'):
+        token = uuid4().hex
+        source = f'{prefix}wtfpl-deploy-probe-{token}-a.tmp'
+        target = f'{prefix}wtfpl-deploy-probe-{token}-b.tmp'
+        data = b'WTFPL deployment write test\n'
+        active = set()
+        try:
+            active.add(source)
+            ftp.storbinary('STOR ' + source, io.BytesIO(data))
+            if digest_remote(ftp, source) != hashlib.sha256(data).hexdigest():
+                raise RuntimeError('Probe transfer checksum mismatch.')
+            active.add(target)
+            ftp.storbinary('STOR ' + target, io.BytesIO(b'Original probe\n'))
+            ftp.rename(source, target)
+            active.remove(source)
+            if digest_remote(ftp, target) != hashlib.sha256(data).hexdigest():
+                raise RuntimeError('Probe overwrite checksum mismatch.')
+        finally:
+            failures = []
+            for name in sorted(active):
+                try:
+                    ftp.delete(name)
+                except ftplib.all_errors:
+                    failures.append(name)
+            if failures:
+                raise RuntimeError('Could not clean up temporary probe(s): ' + ', '.join(failures))
+        print(f'WRITE TEST PASSED: {prefix or "site root"} (temporary files removed).', flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('--publish', action='store_true', help='Actually upload changed files')
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument('--publish', action='store_true', help='Actually upload changed files')
+    modes.add_argument('--test-write', action='store_true', help='Test FTP writes with temporary files only')
     args = parser.parse_args()
 
     names = ('FTP_SERVER', 'FTP_USERNAME', 'FTP_PASSWORD')
@@ -123,6 +158,11 @@ def main():
                 status = 'DIFFERENT' if actual is not None else 'MISSING OR UNREADABLE'
                 print(f'{status}  {name}', flush=True)
                 changes.append((path, name, expected))
+
+        if args.test_write:
+            test_write_access(ftp)
+            print('WRITE TEST COMPLETE: existing website files were not changed.')
+            return
 
         if not args.publish:
             print(f'CHECK ONLY: {len(changes)} file(s) differ; no remote changes made.')
