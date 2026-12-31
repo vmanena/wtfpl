@@ -765,26 +765,22 @@
         'Tímto kliknutím jste nezískali žádné další povinnosti.',
         'Klidně klikněte znovu. Můžete.',
         'Cookies nemáme. Dejte si vlastní.',
-        'Ani tohle nemusíte číst.'
+        'Ani tohle nemusíte číst.',
+        'Maněna je vůl. I tohle můžete šířit.'
       ];
       const button = document.createElement('button');
       button.type = 'button';
       button.textContent = title.textContent;
       title.replaceChildren(button);
-      const rare = 'Maněna je vůl. I tohle můžete šířit.';
       let remaining = [];
       let last;
       let timer;
       button.addEventListener('click', () => {
-        if (slogan.textContent !== rare && Math.random() < 0.05) {
-          slogan.textContent = rare;
-        } else {
-          if (!remaining.length) remaining = lines.slice();
-          const choices = remaining.filter(line => line !== last);
-          last = choices[Math.floor(Math.random() * choices.length)];
-          remaining.splice(remaining.indexOf(last), 1);
-          slogan.textContent = last;
-        }
+        if (!remaining.length) remaining = lines.slice();
+        const choices = remaining.filter(line => line !== last);
+        last = choices[Math.floor(Math.random() * choices.length)];
+        remaining.splice(remaining.indexOf(last), 1);
+        slogan.textContent = last;
         clearTimeout(timer);
         timer = setTimeout(() => { slogan.textContent = original; }, 4000);
       });
