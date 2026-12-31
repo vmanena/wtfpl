@@ -1,6 +1,6 @@
 # WTFPL.cz
 
-[![WTFPL](img/WTFPL_badge_square.svg)](https://wtfpl.cz/)
+[![WTFPL](img/WTFPL_badge_bw_compact_square.svg)](https://wtfpl.cz/)
 
 **Licence, která nic nekomplikuje.**
 
@@ -27,10 +27,14 @@ Autorem první verze je Banlu Kemiyatorn, autorem druhé verze z prosince 2004 j
 | --- | --- |
 | [Logo WTFPL](https://wtfpl.cz/img/WTFPL_logo.svg) | SVG |
 | [Logo WTFPL s průhledným pozadím](https://wtfpl.cz/img/WTFPL_logo_alpha.png) | PNG |
-| [![Hranatý odznak WTFPL](img/WTFPL_badge_square.svg) – hranatý odznak](https://wtfpl.cz/img/WTFPL_badge_square.svg) | SVG |
-| [![Zaoblený odznak WTFPL](img/WTFPL_badge_rounded.svg) – zaoblený odznak](https://wtfpl.cz/img/WTFPL_badge_rounded.svg) | SVG |
-| [Velký odznak WTFPL](https://wtfpl.cz/img/WTFPL_badge_1.png) | PNG |
-| [Malý odznak WTFPL](https://wtfpl.cz/img/WTFPL_badge_2.png) | PNG |
+| [![Černobílý hranatý odznak WTFPL](img/WTFPL_badge_bw_square.svg) – černobílý hranatý (108 × 32)](https://wtfpl.cz/img/WTFPL_badge_bw_square.svg) | SVG |
+| [![Černobílý zaoblený odznak WTFPL](img/WTFPL_badge_bw_rounded.svg) – černobílý zaoblený (108 × 32)](https://wtfpl.cz/img/WTFPL_badge_bw_rounded.svg) | SVG |
+| [![Černobílý kompaktní hranatý odznak WTFPL](img/WTFPL_badge_bw_compact_square.svg) – černobílý kompaktní hranatý (86 × 22)](https://wtfpl.cz/img/WTFPL_badge_bw_compact_square.svg) | SVG |
+| [![Černobílý kompaktní zaoblený odznak WTFPL](img/WTFPL_badge_bw_compact_rounded.svg) – černobílý kompaktní zaoblený (86 × 22)](https://wtfpl.cz/img/WTFPL_badge_bw_compact_rounded.svg) | SVG |
+| [![Žlutočerný hranatý odznak WTFPL](img/WTFPL_badge_square.svg) – žlutočerný hranatý (86 × 22)](https://wtfpl.cz/img/WTFPL_badge_square.svg) | SVG |
+| [![Žlutočerný zaoblený odznak WTFPL](img/WTFPL_badge_rounded.svg) – žlutočerný zaoblený (86 × 22)](https://wtfpl.cz/img/WTFPL_badge_rounded.svg) | SVG |
+| [![Původní velký odznak WTFPL](img/WTFPL_badge_1.png) – původní velký (88 × 31)](https://wtfpl.cz/img/WTFPL_badge_1.png) | PNG |
+| [![Původní malý odznak WTFPL](img/WTFPL_badge_2.png) – původní malý (80 × 15)](https://wtfpl.cz/img/WTFPL_badge_2.png) | PNG |
 
 ## O projektu
 

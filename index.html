@@ -218,9 +218,52 @@
       text-decoration: none;
     }
 
-    .download .badge-preview {
+    .badge-group {
+      margin-top: 20px;
+    }
+
+    .badge-group h3 {
+      font-size: .96rem;
+      margin: 0 0 10px;
+      font-weight: 650;
+    }
+
+    .badge-options {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .badge-option {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 76px;
+      padding: 10px 8px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(255,255,255,.72);
+      text-align: center;
+      text-decoration: none;
+    }
+
+    .badge-option:hover,
+    .badge-option:focus-visible {
+      border-color: var(--muted);
+    }
+
+    .badge-option img {
       display: block;
-      flex: 0 0 auto;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .badge-option span {
+      font-size: .8rem;
+      line-height: 1.35;
+      color: var(--muted);
     }
 
     .download strong {
@@ -255,6 +298,12 @@
 
       .downloads {
         gap: 10px;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .badge-options {
+        grid-template-columns: 1fr;
       }
     }
 
@@ -346,37 +395,56 @@ TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
             <span>→</span>
           </a>
 
-          <a class="download" href="img/WTFPL_badge_square.svg" download>
-            <div>
-              <strong>Hranatý odznak v SVG</strong>
-              <span>Vhodný např. do README na GitHubu</span>
-            </div>
-            <img class="badge-preview" src="img/WTFPL_badge_square.svg" width="86" height="22" alt="">
-          </a>
+        </div>
 
-          <a class="download" href="img/WTFPL_badge_rounded.svg" download>
-            <div>
-              <strong>Zaoblený odznak v SVG</strong>
-              <span>Vhodný např. do zápatí webu</span>
-            </div>
-            <img class="badge-preview" src="img/WTFPL_badge_rounded.svg" width="86" height="22" alt="">
-          </a>
+        <div class="badge-group">
+          <h3>Černobílé odznaky (SVG)</h3>
+          <div class="badge-options">
+            <a class="badge-option" href="img/WTFPL_badge_bw_square.svg" download aria-label="Stáhnout černobílý hranatý odznak SVG, 108 × 32 px">
+              <img src="img/WTFPL_badge_bw_square.svg" width="108" height="32" alt="">
+              <span>Hranatý · 108 × 32</span>
+            </a>
+            <a class="badge-option" href="img/WTFPL_badge_bw_rounded.svg" download aria-label="Stáhnout černobílý zaoblený odznak SVG, 108 × 32 px">
+              <img src="img/WTFPL_badge_bw_rounded.svg" width="108" height="32" alt="">
+              <span>Zaoblený · 108 × 32</span>
+            </a>
+            <a class="badge-option" href="img/WTFPL_badge_bw_compact_square.svg" download aria-label="Stáhnout černobílý kompaktní hranatý odznak SVG, 86 × 22 px">
+              <img src="img/WTFPL_badge_bw_compact_square.svg" width="86" height="22" alt="">
+              <span>Hranatý · 86 × 22</span>
+            </a>
+            <a class="badge-option" href="img/WTFPL_badge_bw_compact_rounded.svg" download aria-label="Stáhnout černobílý kompaktní zaoblený odznak SVG, 86 × 22 px">
+              <img src="img/WTFPL_badge_bw_compact_rounded.svg" width="86" height="22" alt="">
+              <span>Zaoblený · 86 × 22</span>
+            </a>
+          </div>
+        </div>
 
-          <a class="download" href="https://www.wtfpl.cz/img/WTFPL_badge_1.png">
-            <div>
-              <strong>Velký odznak v PNG</strong>
-              <span>Vhodný např. do zápatí webu</span>
-            </div>
-            <span>→</span>
-          </a>
+        <div class="badge-group">
+          <h3>Žlutočerné odznaky (SVG)</h3>
+          <div class="badge-options">
+            <a class="badge-option" href="img/WTFPL_badge_square.svg" download aria-label="Stáhnout žlutočerný hranatý odznak SVG, 86 × 22 px">
+              <img src="img/WTFPL_badge_square.svg" width="86" height="22" alt="">
+              <span>Hranatý · 86 × 22</span>
+            </a>
+            <a class="badge-option" href="img/WTFPL_badge_rounded.svg" download aria-label="Stáhnout žlutočerný zaoblený odznak SVG, 86 × 22 px">
+              <img src="img/WTFPL_badge_rounded.svg" width="86" height="22" alt="">
+              <span>Zaoblený · 86 × 22</span>
+            </a>
+          </div>
+        </div>
 
-          <a class="download" href="https://www.wtfpl.cz/img/WTFPL_badge_2.png">
-            <div>
-              <strong>Malý odznak v PNG</strong>
-              <span>Jednoduchá varianta, vhodná k vložení do textu</span>
-            </div>
-            <span>→</span>
-          </a>
+        <div class="badge-group">
+          <h3>Původní odznaky (PNG)</h3>
+          <div class="badge-options">
+            <a class="badge-option" href="img/WTFPL_badge_1.png" download aria-label="Stáhnout původní velký odznak PNG, 88 × 31 px">
+              <img src="img/WTFPL_badge_1.png" width="88" height="31" alt="">
+              <span>Velký · 88 × 31</span>
+            </a>
+            <a class="badge-option" href="img/WTFPL_badge_2.png" download aria-label="Stáhnout původní malý odznak PNG, 80 × 15 px">
+              <img src="img/WTFPL_badge_2.png" width="80" height="15" alt="">
+              <span>Malý · 80 × 15</span>
+            </a>
+          </div>
         </div>
       </aside>
     </div>
