@@ -10,6 +10,6 @@ Workflow **Deploy WTFPL.cz via FTP** je zatím ruční:
 2. V Actions spusťte workflow na větvi `main` s volbou `publish` vypnutou. Jen porovná soubory na serveru a v repozitáři.
 3. Po kontrole spusťte workflow ještě jednou s volbou `publish` zapnutou. Nahraje a ověří pouze soubory, které se liší.
 
-Cílový adresář je `/www`, port 21. Nasazuje se jen `index.html` a obsah `img/`, žádné jiné soubory repozitáře. Existující soubory mimo tento rozsah se nemažou ani neupravují. Adresáře pro nové vnořené soubory musí na serveru existovat. Při výpadku přenosu se veřejný soubor nepřepisuje neúplným souborem; je potřeba, aby FTP server podporoval přejmenování do cílového názvu.
+Cílový adresář je `/www/wtfpl.cz`, port 21. Nasazuje se jen `index.html` a obsah `img/`, žádné jiné soubory repozitáře. Existující soubory mimo tento rozsah se nemažou ani neupravují. Adresáře pro nové vnořené soubory musí na serveru existovat. Při výpadku přenosu se veřejný soubor nepřepisuje neúplným souborem; je potřeba, aby FTP server podporoval přejmenování do cílového názvu.
 
-**Pozor:** hosting nabízí pouze nešifrované FTP. Heslo je uložené v GitHub Secrets, ale při připojení se přenáší bez šifrování. Pokud to hosting umožní, použijte vyhrazený FTP účet omezený na `/www` a unikátní heslo.
+**Pozor:** hosting nabízí pouze nešifrované FTP. Heslo je uložené v GitHub Secrets, ale při připojení se přenáší bez šifrování. Pokud to hosting umožní, použijte vyhrazený FTP účet omezený na `/www/wtfpl.cz` a unikátní heslo.

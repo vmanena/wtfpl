@@ -8,7 +8,7 @@ from pathlib import Path, PurePosixPath
 from uuid import uuid4
 
 ROOT = Path(__file__).resolve().parents[2]
-REMOTE_ROOT = '/www'
+REMOTE_ROOT = '/www/wtfpl.cz'
 
 
 def digest_file(path):
@@ -41,11 +41,11 @@ def diagnose_missing_index(ftp):
     try:
         entries = ftp.nlst()
     except ftplib.all_errors:
-        print('Directory listing unavailable; inspect /www in your FTP client.')
+        print(f'Directory listing unavailable; inspect {REMOTE_ROOT} in your FTP client.')
         return
     names = {PurePosixPath(entry.rstrip('/')).name for entry in entries}
     known = sorted(name for name in names if name.casefold() in safe_names)
-    print('Recognized web entries in /www: ' + (', '.join(known) or '(none)'))
+    print(f'Recognized web entries in {REMOTE_ROOT}: ' + (', '.join(known) or '(none)'))
     if 'index.html' in names:
         print('index.html is listed but could not be read; check FTP permissions.')
     else:
@@ -105,9 +105,9 @@ def main():
         ftp.login(os.environ['FTP_USERNAME'], os.environ['FTP_PASSWORD'])
         ftp.set_pasv(True)
         ftp.cwd(REMOTE_ROOT)
-        if PurePosixPath(ftp.pwd()).name != 'www':
-            raise RuntimeError('FTP working directory is not www; aborting.')
-        print('FTP connection and /www confirmed.', flush=True)
+        if PurePosixPath(ftp.pwd()) != PurePosixPath(REMOTE_ROOT):
+            raise RuntimeError('FTP working directory does not match expected site root; aborting.')
+        print(f'FTP connection and {REMOTE_ROOT} confirmed.', flush=True)
         # Refuse to deploy unless the existing website is readable at this path.
         if remote_digest_or_unknown(ftp, 'index.html') is None:
             diagnose_missing_index(ftp)
@@ -128,7 +128,7 @@ def main():
             print(f'CHECK ONLY: {len(changes)} file(s) differ; no remote changes made.')
             return
 
-        # All files in the original website are in existing www/img or www itself.
+        # All files in the original website are in the site root or its img directory.
         # Assets first, index last. No remote directory mirroring or deleting old files.
         for path, name, expected in changes:
             upload(ftp, path, name, expected)
