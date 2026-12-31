@@ -73,11 +73,8 @@
       line-height: 1.02;
     }
 
-    h1 {
-      font-size: clamp(2.2rem, 5vw, 3.5rem);
-    }
-
     .license-heading {
+      --title-size: clamp(2.2rem, 5vw, 3.5rem);
       display: grid;
       grid-template-columns: auto 1fr;
       align-items: center;
@@ -85,10 +82,13 @@
       margin-bottom: 16px;
     }
 
+    .license-heading h1 { font-size: var(--title-size); }
+
     .license-heading img {
       display: block;
-      width: 56px;
+      width: var(--title-size);
       height: auto;
+      transform: translateY(7%);
     }
 
     .license-heading .tagline {
@@ -521,7 +521,6 @@
 
     @media (max-width: 480px) {
       .license-card { padding: 18px; }
-      .license-heading img { width: 44px; }
       .license { padding: 14px; }
       .license pre { font-size: .83rem; }
       .license-tools { align-items: flex-start; gap: 10px 12px; }
