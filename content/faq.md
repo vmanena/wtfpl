@@ -4,6 +4,12 @@ Mým hlavním cílem je motivovat ostatní učitele i další lidi k tvorbě a s
 
 Snažím se jít příkladem vlastní tvorbou a zároveň nabídnout ostatním jednoduchý a osvědčený nástroj, který jim takové sdílení usnadní. Tím je právě licence WTFPL.
 
+### Proč vznikl samostatný web WTFPL.cz?
+
+Chtěl jsem lidem co nejvíce usnadnit používání licence WTFPL. Když pod ní zveřejníte své dílo, můžete jednoduše odkázat na wtfpl.cz, kde je úplné znění licence. Najdete tu také hotová loga, odznaky a další materiály, které můžete rovnou použít ve svých projektech.
+
+Web zároveň slouží k propagaci licence WTFPL a myšlenky svobodného sdílení.
+
 ### Musím uvádět autora?
 
 WTFPL sama uvedení autora nepožaduje. Tím však nejsou dotčena práva, kterých se podle použitelného práva nelze vzdát.
