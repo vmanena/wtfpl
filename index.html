@@ -278,11 +278,16 @@
       min-height: 108px;
       padding: 12px;
       border-radius: 10px;
-      background: #fff;
+      --tile: #e6e6e6;
+      background-color: #f5f5f5;
+      background-image: conic-gradient(var(--tile) 25%, transparent 0 50%, var(--tile) 0 75%, transparent 0);
+      background-size: 20px 20px;
+      background-position: center;
     }
 
     .logo-preview.dark {
-      background: #141414;
+      --tile: #383838;
+      background-color: #494949;
     }
 
     .logo-preview img {
