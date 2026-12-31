@@ -30,6 +30,29 @@ def remote_digest_or_unknown(ftp, path):
         raise
 
 
+def diagnose_missing_index(ftp):
+    # Actions logs are public: do not dump arbitrary FTP filenames or paths.
+    safe_names = {
+        'index.html', 'index.htm', 'index.php', 'index.phtml', 'index.php3',
+        'index.php4', 'index.php5', 'default.html', 'default.htm', 'default.php',
+        'home.html', 'home.htm', 'home.php', 'img', 'www', 'html', 'htdocs',
+        'public', 'public_html', 'web', '.htaccess',
+    }
+    try:
+        entries = ftp.nlst()
+    except ftplib.all_errors:
+        print('Directory listing unavailable; inspect /www in your FTP client.')
+        return
+    names = {PurePosixPath(entry.rstrip('/')).name for entry in entries}
+    known = sorted(name for name in names if name.casefold() in safe_names)
+    print('Recognized web entries in /www: ' + (', '.join(known) or '(none)'))
+    if 'index.html' in names:
+        print('index.html is listed but could not be read; check FTP permissions.')
+    else:
+        print('index.html was not found in directory listing.')
+    print('Other entry names are intentionally omitted from the public log.')
+
+
 def public_files():
     # Deliberate allowlist: repository metadata, scripts and README never get uploaded.
     index = ROOT / 'index.html'
@@ -84,8 +107,11 @@ def main():
         ftp.cwd(REMOTE_ROOT)
         if PurePosixPath(ftp.pwd()).name != 'www':
             raise RuntimeError('FTP working directory is not www; aborting.')
+        print('FTP connection and /www confirmed.', flush=True)
         # Refuse to deploy unless the existing website is readable at this path.
-        digest_remote(ftp, 'index.html')
+        if remote_digest_or_unknown(ftp, 'index.html') is None:
+            diagnose_missing_index(ftp)
+            raise SystemExit('Existing index.html could not be read. No remote changes made.')
 
         changes = []
         for path, name in files:
