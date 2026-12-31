@@ -1,6 +1,11 @@
 name: Deploy WTFPL.cz via FTP
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'img/**'
   workflow_dispatch:
     inputs:
       publish:
@@ -30,14 +35,15 @@ jobs:
       - name: Checkout sources
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
+          ref: refs/heads/main
           persist-credentials: false
       - name: Check or publish website
         env:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
           FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
-          PUBLISH: ${{ inputs.publish }}
-          TEST_WRITE: ${{ inputs.test_write }}
+          PUBLISH: ${{ github.event_name == 'push' || inputs.publish }}
+          TEST_WRITE: ${{ github.event_name == 'workflow_dispatch' && inputs.test_write }}
         run: |
           args=()
           if [ "$PUBLISH" = "true" ]; then args+=(--publish); fi
