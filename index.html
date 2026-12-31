@@ -494,9 +494,7 @@
           <pre id="license-text"><!-- CONTENT:LICENSE --></pre>
         </div>
         <div class="license-tools">
-          <button type="button" class="button primary" id="copy-license" hidden>Zkopírovat text licence</button>
           <a class="button" href="license.txt" download="LICENSE">Stáhnout LICENSE</a>
-          <span class="sr-only" role="status" id="license-status"></span>
         </div>
         <div class="license-links">
           <a href="https://www.wtfpl.net/" rel="noopener noreferrer">Oficiální web</a>
@@ -712,25 +710,6 @@
         }
         if (!copied) throw new Error('Clipboard unavailable');
       }
-
-      const licenseButton = document.getElementById('copy-license');
-      const licenseStatus = document.getElementById('license-status');
-      licenseButton.hidden = false;
-      licenseButton.addEventListener('click', async () => {
-        const value = document.getElementById('license-text').textContent;
-        try {
-          await copyText(value);
-          licenseButton.textContent = 'Zkopírováno';
-          licenseStatus.textContent = 'Text licence byl zkopírován.';
-          clearTimeout(timers.get(licenseButton));
-          timers.set(licenseButton, setTimeout(() => {
-            licenseButton.textContent = 'Zkopírovat text licence';
-            licenseStatus.textContent = '';
-          }, 1800));
-        } catch (error) {
-          window.prompt('Zkopírujte text licence:', value);
-        }
-      });
 
       function openLinkedDetails() {
         const target = document.getElementById(location.hash.slice(1));
