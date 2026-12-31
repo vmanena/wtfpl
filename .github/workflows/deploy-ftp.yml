@@ -6,6 +6,10 @@ on:
     paths:
       - 'index.html'
       - 'img/**'
+      - 'content/**'
+      - '.github/scripts/build_site.py'
+      - '.github/scripts/deploy_ftp.py'
+      - '.github/workflows/deploy-ftp.yml'
   workflow_dispatch:
     inputs:
       publish:
@@ -37,6 +41,13 @@ jobs:
         with:
           ref: refs/heads/main
           persist-credentials: false
+      - name: Build static website
+        run: |
+          if ! command -v pandoc >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends pandoc
+          fi
+          python3 .github/scripts/build_site.py
       - name: Check or publish website
         env:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}

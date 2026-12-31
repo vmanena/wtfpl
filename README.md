@@ -17,9 +17,10 @@ Autorem první verze je Banlu Kemiyatorn, autorem druhé verze z prosince 2004 j
 ## Co na webu najdete?
 
 - Stručné vysvětlení licence WTFPL v češtině.
-- Úplné znění originální licence WTFPL verze 2.
+- Úplné znění originální licence WTFPL verze 2, včetně [souboru ke stažení](https://wtfpl.cz/license.txt).
 - Odkazy na [oficiální web licence](https://www.wtfpl.net/) a [český překlad na Wikipedii](https://cs.wikipedia.org/wiki/WTFPL).
 - Loga a odznaky ke stažení v různých formátech.
+- [Jak licenci použít](https://wtfpl.cz/#pouziti), [časté dotazy](https://wtfpl.cz/#faq) a [projekty využívající WTFPL](https://wtfpl.cz/#projekty).
 
 ## Loga a odznaky
 

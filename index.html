@@ -4,8 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Licence WTFPL</title>
-  <meta name="description" content="Licence WTFPL">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Úplný text licence WTFPL verze 2, loga a odznaky ke stažení.">
   <meta property="og:title" content="Licence WTFPL">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://wtfpl.cz/">
@@ -20,7 +19,8 @@
   <meta name="twitter:description" content="Text licence WTFPL, loga a odznaky ke stažení.">
   <meta name="twitter:image" content="https://wtfpl.cz/img/social-preview.png">
   <meta name="twitter:image:alt" content="WTFPL – Licence, která nic nekomplikuje. wtfpl.cz">
-  <link rel="icon" type="image/x-icon" href="img/WTFPL_logo.svg">
+  <link rel="canonical" href="https://wtfpl.cz/">
+  <link rel="icon" type="image/svg+xml" href="img/WTFPL_logo.svg">
   <style>
     :root {
       --bg: #f6f7f8;
@@ -57,11 +57,6 @@
       margin: 0 auto;
     }
 
-    .hero {
-      padding: 24px 0 18px;
-    }
-
-    .hero-card,
     .section,
     .footer {
       background: var(--panel);
@@ -72,29 +67,6 @@
       border-radius: var(--radius);
     }
 
-    .hero-card {
-      padding: 28px;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-size: .82rem;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 18px;
-    }
-
-    .eyebrow::before {
-      content: "";
-      width: 28px;
-      height: 1px;
-      background: currentColor;
-      opacity: .45;
-    }
-
     h1, h2 {
       margin: 0;
       letter-spacing: -0.03em;
@@ -102,41 +74,77 @@
     }
 
     h1 {
-      font-size: clamp(2.1rem, 7vw, 4.8rem);
-      max-width: 10ch;
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
     }
 
-    .lead {
-      font-size: clamp(1.02rem, 2.7vw, 1.2rem);
-      color: var(--muted);
-      max-width: 58ch;
-      margin: 18px 0 0;
-    }
-
-    .actions {
+    .license-heading {
       display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .license-heading img {
+      display: block;
+      width: 56px;
+      height: auto;
+    }
+
+    .license-heading .tagline {
+      margin: 5px 0 0;
+      font-weight: 650;
+      color: var(--muted);
+    }
+
+    .license-card .lead {
+      max-width: 76ch;
+      margin: 0;
+      font-size: 1rem;
+    }
+
+    .license-tools, .license-links, .section-nav {
+      display: flex;
+      align-items: center;
       flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 26px;
+      gap: 10px 16px;
+    }
+
+    .license-tools { margin-top: 16px; }
+    .license-links {
+      margin-top: 14px;
+      font-size: .88rem;
+      color: var(--muted);
+    }
+    .section-nav {
+      gap: 8px 20px;
+      margin: 18px 4px;
+      font-size: .92rem;
+      color: var(--muted);
     }
 
     .button {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-height: 46px;
-      padding: 0 18px;
-      border-radius: 999px;
+      min-height: 42px;
+      padding: 0 14px;
+      border-radius: 10px;
+      font: inherit;
+      color: var(--text);
+      background: white;
+      cursor: pointer;
       border: 1px solid var(--line);
       text-decoration: none;
       font-weight: 600;
       transition: transform .18s ease, background-color .18s ease, border-color .18s ease;
     }
 
+    .button[hidden] { display: none; }
+
     .button.primary {
-      background: var(--accent);
-      color: white;
-      border-color: var(--accent);
+      background: #ffda38;
+      color: #111315;
+      border-color: #e8c52b;
     }
 
     .button:hover,
@@ -144,40 +152,8 @@
       transform: translateY(-1px);
     }
 
-    .meta {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 14px;
-      margin-top: 28px;
-    }
-
-    .meta div {
-      padding: 16px;
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      background: rgba(255,255,255,.72);
-    }
-
-    .meta dt {
-      font-size: .82rem;
-      color: var(--muted);
-      margin-bottom: 4px;
-    }
-
-    .meta dd {
-      margin: 0;
-      font-weight: 700;
-      font-size: .96rem;
-    }
-
     main {
-      padding: 8px 0 28px;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: 1.05fr .95fr;
-      gap: 18px;
+      padding: 24px 0 28px;
     }
 
     .section {
@@ -204,27 +180,11 @@
     }
 
     .license pre {
-      margin: 0;
+      max-width: 70ch;
+      margin: 0 auto;
       font: 500 .92rem/1.65 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       white-space: pre-wrap;
-    }
-
-    .downloads {
-      display: grid;
-      gap: 12px;
-      margin-top: 18px;
-    }
-
-    .download {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      padding: 14px 16px;
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      background: rgba(255,255,255,.72);
-      text-decoration: none;
+      overflow-wrap: anywhere;
     }
 
     .logo-options {
@@ -423,13 +383,30 @@
 
     .footer p { margin: 0; }
 
-    @media (max-width: 780px) {
-      .grid,
-      .meta {
-        grid-template-columns: 1fr;
-      }
+    .extra-info { margin-top: 18px; }
+    .markdown blockquote { margin: 12px 0; padding: 8px 14px; border-left: 3px solid #ffda38; background: #fffdf2; }
+    .markdown blockquote p { margin: 0; }
+    .info-item + .info-item { border-top: 1px solid var(--line); }
+    .info-item summary {
+      cursor: pointer;
+      padding: 12px 0;
+      font-size: 1.03rem;
+      font-weight: 650;
+    }
+    .info-item:first-child:not([open]) summary { padding-top: 0; }
+    .info-item:last-child:not([open]) summary { padding-bottom: 0; }
+    .markdown { padding: 4px 0 16px; max-width: 74ch; }
+    .markdown h3 { margin: 18px 0 6px; font-size: 1rem; }
+    .markdown p, .markdown li { color: var(--muted); }
+    .markdown ul, .markdown ol { padding-left: 1.4em; }
+    .markdown code { overflow-wrap: anywhere; background: #f0f1f2; padding: 2px 4px; border-radius: 4px; }
+    .markdown pre { overflow-x: auto; padding: 12px; border: 1px solid var(--line); border-radius: 10px; }
+    .markdown pre code { background: none; padding: 0; }
+    .markdown > :last-child { margin-bottom: 0; }
 
-      .hero-card,
+    @media (max-width: 780px) {
+      main { padding-top: 16px; }
+
       .section {
         padding: 22px;
       }
@@ -442,6 +419,15 @@
         grid-template-columns: 1fr;
         gap: 0;
       }
+    }
+
+    @media (max-width: 480px) {
+      .license-card { padding: 18px; }
+      .license-heading img { width: 44px; }
+      .license { padding: 14px; }
+      .license pre { font-size: .83rem; }
+      .license-tools { align-items: stretch; gap: 8px; }
+      .license-tools .button { flex: 1 1 auto; font-size: .9rem; }
     }
 
     @media (max-width: 360px) {
@@ -457,65 +443,39 @@
   </style>
 </head>
 <body>
-  <header class="hero">
-    <div class="wrap">
-      <section class="hero-card">
-        <div class="eyebrow">Do What the Fuck You Want to Public License</div>
-        <h1>Licence, která nic nekomplikuje.</h1>
-        <p class="lead">
-          S dílem uvolněným pod licencí WTFPL si můžete dělat cokoliv chcete. <b>Můžete ho upravit a využít komerčně, nemusíte uvádět jméno autora, ani ho žádat o povolení.</b> Vážně v tom není žádný háček, je zbytečné ho hledat. Místo toho si radši užijte práci s dílem, které vám někdo poskytl.
-        </p>
-
-        <div class="actions">
-          <a class="button primary" href="#text-licence">Přejít na text licence</a>
-          <a class="button" href="https://www.wtfpl.net" rel="noopener noreferrer">Oficiální web</a>
-          <a class="button" href="https://cs.wikipedia.org/wiki/WTFPL" rel="noopener noreferrer">Překlad na Wikipedii</a>
-        </div>
-
-        <dl class="meta">
-          <div>
-            <dt>Verze</dt>
-            <dd>2 / prosinec 2004</dd>
-          </div>
-          <div>
-            <dt>Princip</dt>
-            <dd>Dělej si, co chceš</dd>
-          </div>
-          <div>
-            <dt>Forma</dt>
-            <dd>Krátká, čitelná, bez balastu</dd>
-          </div>
-        </dl>
-      </section>
-    </div>
-  </header>
-
   <main>
-    <div class="wrap grid">
-      <section class="section" id="text-licence">
-        <h2>Celý text licence</h2>
-        <p>
-          První verzi napsal Banlu Kemiyatorn. Autorem druhé verze je Samuel „Sam“ Hocevar.
-        </p>
-
+    <div class="wrap">
+      <section class="section license-card" id="text-licence" aria-labelledby="page-title">
+        <header class="license-heading">
+          <img src="img/WTFPL_logo.svg" width="56" alt="">
+          <div>
+            <h1 id="page-title">WTFPL</h1>
+            <p class="tagline">Licence, která nic nekomplikuje.</p>
+          </div>
+        </header>
+        <p class="lead">Dílo pod licencí WTFPL můžete používat, kopírovat, upravovat, šířit i komerčně využívat. Licence sama nevyžaduje uvedení autora ani další svolení.</p>
+        <h2 class="sr-only">Úplné znění licence WTFPL</h2>
         <div class="license" aria-label="Celý text licence WTFPL">
-<pre>DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE
-Version 2, December 2004
-
-Copyright (C) 2004 Sam Hocevar &lt;sam@hocevar.net&gt;
-
-Everyone is permitted to copy and distribute verbatim or modified
-copies of this license document, and changing it is allowed as long
-as the name is changed.
-
-DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE
-TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
-
-0. You just DO WHAT THE FUCK YOU WANT TO.</pre>
+          <pre id="license-text"><!-- CONTENT:LICENSE --></pre>
+        </div>
+        <div class="license-tools">
+          <button type="button" class="button primary" id="copy-license" hidden>Zkopírovat text licence</button>
+          <a class="button" href="license.txt" download="LICENSE">Stáhnout LICENSE</a>
+          <span class="sr-only" role="status" id="license-status"></span>
+        </div>
+        <div class="license-links">
+          <a href="https://www.wtfpl.net/" rel="noopener noreferrer">Oficiální web</a>
+          <a href="https://cs.wikipedia.org/wiki/WTFPL" rel="noopener noreferrer">Český překlad na Wikipedii</a>
         </div>
       </section>
-
-      <aside class="section" id="loga">
+      <nav class="section-nav" aria-label="Další obsah">
+        <a href="#loga">Loga</a>
+        <a href="#odznaky">Odznaky</a>
+        <a href="#pouziti">Jak licenci použít</a>
+        <a href="#faq">Časté dotazy</a>
+        <a href="#projekty">Projekty</a>
+      </nav>
+      <section class="section logo-library" id="loga">
         <h2>Logo</h2>
         <p>Černá a bílá varianta na průhledném pozadí.</p>
         <div class="logo-options">
@@ -540,7 +500,7 @@ TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
             </div>
           </div>
         </div>
-      </aside>
+      </section>
     </div>
 
     <section class="wrap section badge-library" id="odznaky">
@@ -646,6 +606,22 @@ TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
       <span class="sr-only" role="status" id="copy-status"></span>
     </section>
 
+    <section class="wrap section extra-info" aria-label="Další informace o licenci">
+      <h2 class="sr-only">Další informace o licenci</h2>
+      <details class="info-item" id="pouziti">
+        <summary>Jak licenci použít</summary>
+        <div class="markdown"><!-- CONTENT:POUZITI --></div>
+      </details>
+      <details class="info-item" id="faq">
+        <summary>Časté dotazy</summary>
+        <div class="markdown"><!-- CONTENT:FAQ --></div>
+      </details>
+      <details class="info-item" id="projekty">
+        <summary>Projekty pod licencí WTFPL</summary>
+        <div class="markdown"><!-- CONTENT:PROJEKTY --></div>
+      </details>
+    </section>
+
     <div class="wrap">
       <footer class="footer">
         <p>
@@ -684,6 +660,38 @@ TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
         }
         if (!copied) throw new Error('Clipboard unavailable');
       }
+
+      const licenseButton = document.getElementById('copy-license');
+      const licenseStatus = document.getElementById('license-status');
+      licenseButton.hidden = false;
+      licenseButton.addEventListener('click', async () => {
+        const value = document.getElementById('license-text').textContent;
+        try {
+          await copyText(value);
+          licenseButton.textContent = 'Zkopírováno';
+          licenseStatus.textContent = 'Text licence byl zkopírován.';
+          clearTimeout(timers.get(licenseButton));
+          timers.set(licenseButton, setTimeout(() => {
+            licenseButton.textContent = 'Zkopírovat text licence';
+            licenseStatus.textContent = '';
+          }, 1800));
+        } catch (error) {
+          window.prompt('Zkopírujte text licence:', value);
+        }
+      });
+
+      function openLinkedDetails() {
+        const target = document.getElementById(location.hash.slice(1));
+        if (target && target.tagName === 'DETAILS') target.open = true;
+      }
+      window.addEventListener('hashchange', openLinkedDetails);
+      document.querySelectorAll('.section-nav a').forEach(link => {
+        link.addEventListener('click', () => {
+          const target = document.getElementById(link.hash.slice(1));
+          if (target && target.tagName === 'DETAILS') target.open = true;
+        });
+      });
+      openLinkedDetails();
 
       library.addEventListener('click', async event => {
         const button = event.target.closest('button[data-copy]');

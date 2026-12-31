@@ -8,7 +8,7 @@ import os
 from pathlib import Path, PurePosixPath
 from uuid import uuid4
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[2] / 'dist'
 REMOTE_ROOT = '/www/wtfpl.cz'
 
 
@@ -58,9 +58,10 @@ def public_files():
     # Deliberate allowlist: repository metadata, scripts and README never get uploaded.
     index = ROOT / 'index.html'
     images = ROOT / 'img'
-    if not index.is_file() or not images.is_dir():
+    license_file = ROOT / 'license.txt'
+    if not index.is_file() or not images.is_dir() or not license_file.is_file():
         raise RuntimeError('Missing expected website files.')
-    files = sorted(p for p in images.rglob('*') if p.is_file()) + [index]
+    files = sorted(p for p in images.rglob('*') if p.is_file()) + [license_file, index]
     for path in files:
         if path.is_symlink() or any(parent.is_symlink() for parent in path.parents if parent.is_relative_to(ROOT)):
             raise RuntimeError('Symlinks are not allowed in deployable files.')
