@@ -10,6 +10,14 @@ Chtěl jsem lidem co nejvíce usnadnit používání licence WTFPL. Když pod n�
 
 Web zároveň slouží k propagaci licence WTFPL a myšlenky svobodného sdílení.
 
+### Chtěl bych licenci používat ve škole, ale připadá mi moc sprostá. Co s tím?
+
+Mně osobně právě ta sprostota vyhovuje. Autorské právo může na žáky působit jako něco složitého a nudného. Neobvyklý název licence je dokáže zaujmout a může být skvělým začátkem debaty o autorských právech a svobodném sdílení.
+
+Navíc se jazyk mění. Z vlastní zkušenosti vím, že řada mladých lidí používá zkratku WTF i v běžné mluvě a nemusí ji vnímat tak vulgárně jako my. Podobné je to se slovem *sranda*. Vzniklo ze slovesa *srát* a [starší slovníky](https://ssjc.ujc.cas.cz/search.php?heslo=sranda&hsubstr=no) ho označovaly za vulgární. Dnes ho běžně používáme, aniž bychom se pozastavovali nad tím, že by mělo být sprosté.
+
+Pokud vám i přesto původní formulace připadá příliš ostrá, klidně při výuce použijte mírnější český překlad: **Dělej si, co sakra chceš.** Své dílo přitom můžete označit jako WTFPL s odkazem na původní znění licence.
+
 ### Musím uvádět autora?
 
 WTFPL sama uvedení autora nepožaduje. Tím však nejsou dotčena práva, kterých se podle použitelného práva nelze vzdát.
