@@ -130,6 +130,34 @@
       border-radius: 2px;
       box-shadow: 0 0 0 1px rgba(17,19,21,.14);
     }
+    .license-facts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin: 20px 0 0;
+    }
+
+    .license-facts > div {
+      min-width: 0;
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: rgba(255,255,255,.72);
+    }
+
+    .license-facts dt {
+      color: var(--muted);
+      font-size: .82rem;
+      line-height: 1.4;
+    }
+
+    .license-facts dd {
+      margin: 6px 0 0;
+      font-size: .96rem;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+
     .section-nav {
       gap: 8px 20px;
       margin: 18px 4px;
@@ -440,6 +468,12 @@
       }
     }
 
+    @media (max-width: 640px) {
+      .license-facts { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+      .license-facts > div { display: grid; grid-template-columns: 68px minmax(0, 1fr); align-items: baseline; gap: 8px; padding: 10px 12px; }
+      .license-facts dd { margin: 0; }
+    }
+
     @media (max-width: 580px) {
       .copy-actions { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); }
       .copy-actions a { grid-column: 1 / -1; }
@@ -496,6 +530,20 @@
             </a>
           </div>
         </div>
+        <dl class="license-facts" aria-label="Licence v kostce">
+          <div>
+            <dt>Verze</dt>
+            <dd>2 / prosinec 2004</dd>
+          </div>
+          <div>
+            <dt>Princip</dt>
+            <dd>Dělej si, co chceš</dd>
+          </div>
+          <div>
+            <dt>Forma</dt>
+            <dd>Krátká, čitelná, bez balastu</dd>
+          </div>
+        </dl>
       </section>
       <nav class="section-nav" aria-label="Další obsah">
         <a href="#loga">Loga</a>
