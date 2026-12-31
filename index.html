@@ -455,31 +455,30 @@
     .markdown pre code { background: none; padding: 0; }
     .markdown > :last-child { margin-bottom: 0; }
 
-    @media (min-width: 940px) {
+    @media (min-width: 980px) {
       .license-layout {
         display: grid;
-        grid-template-columns: minmax(0, 1fr) 220px;
-        gap: 20px;
+        grid-template-columns: minmax(0, 1fr) 248px;
+        grid-template-areas: "license facts" "tools tools";
+        gap: 16px 18px;
         align-items: stretch;
       }
 
-      .license-tools {
-        margin-top: 0;
+      .license { grid-area: license; }
+      .license-tools { grid-area: tools; margin-top: 0; }
+
+      .license-facts {
+        grid-area: facts;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: repeat(3, minmax(0, 1fr));
+        margin: 0;
+      }
+
+      .license-facts > div {
+        display: flex;
         flex-direction: column;
-        flex-wrap: nowrap;
-        align-items: stretch;
         justify-content: center;
-        gap: 16px;
       }
-
-      .license-links {
-        flex-direction: column;
-        align-items: center;
-        flex-wrap: nowrap;
-        gap: 12px;
-      }
-
-      .license-links .localized-link { white-space: nowrap; }
     }
 
     @media (max-width: 780px) {
@@ -562,21 +561,21 @@
               </a>
             </div>
           </div>
+          <dl class="license-facts" aria-label="Licence v kostce">
+            <div>
+              <dt>Verze</dt>
+              <dd>2 / prosinec 2004</dd>
+            </div>
+            <div>
+              <dt>Princip</dt>
+              <dd>Dělej si, co chceš</dd>
+            </div>
+            <div>
+              <dt>Forma</dt>
+              <dd>Krátká, čitelná, bez balastu</dd>
+            </div>
+          </dl>
         </div>
-        <dl class="license-facts" aria-label="Licence v kostce">
-          <div>
-            <dt>Verze</dt>
-            <dd>2 / prosinec 2004</dd>
-          </div>
-          <div>
-            <dt>Princip</dt>
-            <dd>Dělej si, co chceš</dd>
-          </div>
-          <div>
-            <dt>Forma</dt>
-            <dd>Krátká, čitelná, bez balastu</dd>
-          </div>
-        </dl>
       </section>
       <nav class="section-nav" aria-label="Další obsah">
         <a href="#loga">Loga</a>
