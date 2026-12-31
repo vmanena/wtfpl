@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Licence WTFPL</title>
+  <meta name="description" content="Licence WTFPL">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta property="og:title" content="Licence WTFPL">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wtfpl.cz/">
+  <meta property="og:image" content="https://wtfpl.cz/img/WTFPL_logo_bw.png">
+  <meta property="og:description" content="Informace o licenci WTFPL">
+  <link rel="icon" type="image/x-icon" href="img/WTFPL_logo.svg">
+  <style>
+    :root {
+      --bg: #f6f7f8;
+      --panel: rgba(255,255,255,.78);
+      --text: #111315;
+      --muted: #5c6670;
+      --line: rgba(17,19,21,.1);
+      --accent: #111315;
+      --shadow: 0 12px 40px rgba(17,19,21,.08);
+      --radius: 24px;
+      --max: 980px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(17,19,21,.04), transparent 34%),
+        linear-gradient(180deg, #fbfbfc 0%, var(--bg) 100%);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration-color: rgba(17,19,21,.28);
+      text-underline-offset: .16em;
+    }
+
+    .wrap {
+      width: min(calc(100% - 32px), var(--max));
+      margin: 0 auto;
+    }
+
+    .hero {
+      padding: 24px 0 18px;
+    }
+
+    .hero-card,
+    .section,
+    .footer {
+      background: var(--panel);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      border-radius: var(--radius);
+    }
+
+    .hero-card {
+      padding: 28px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: .82rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 1px;
+      background: currentColor;
+      opacity: .45;
+    }
+
+    h1, h2 {
+      margin: 0;
+      letter-spacing: -0.03em;
+      line-height: 1.02;
+    }
+
+    h1 {
+      font-size: clamp(2.1rem, 7vw, 4.8rem);
+      max-width: 10ch;
+    }
+
+    .lead {
+      font-size: clamp(1.02rem, 2.7vw, 1.2rem);
+      color: var(--muted);
+      max-width: 58ch;
+      margin: 18px 0 0;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 26px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0 18px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform .18s ease, background-color .18s ease, border-color .18s ease;
+    }
+
+    .button.primary {
+      background: var(--accent);
+      color: white;
+      border-color: var(--accent);
+    }
+
+    .button:hover,
+    .button:focus-visible {
+      transform: translateY(-1px);
+    }
+
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .meta div {
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255,255,255,.72);
+    }
+
+    .meta dt {
+      font-size: .82rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .meta dd {
+      margin: 0;
+      font-weight: 700;
+      font-size: .96rem;
+    }
+
+    main {
+      padding: 8px 0 28px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 18px;
+    }
+
+    .section {
+      padding: 24px;
+    }
+
+    .section h2 {
+      font-size: clamp(1.3rem, 3.4vw, 2rem);
+      margin-bottom: 14px;
+    }
+
+    .section p {
+      margin: 0 0 14px;
+      color: var(--muted);
+    }
+
+    .license {
+      margin-top: 18px;
+      padding: 18px;
+      background: #111315;
+      color: #f5f7f8;
+      border-radius: 18px;
+      overflow-x: auto;
+    }
+
+    .license pre {
+      margin: 0;
+      font: 500 .92rem/1.65 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      white-space: pre-wrap;
+    }
+
+    .downloads {
+      display: grid;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .download {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255,255,255,.72);
+      text-decoration: none;
+    }
+
+    .download strong {
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .download span {
+      color: var(--muted);
+      font-size: .92rem;
+    }
+
+    .footer {
+      margin: 18px 0 32px;
+      padding: 18px 22px;
+      color: var(--muted);
+      font-size: .95rem;
+    }
+
+    .footer p { margin: 0; }
+
+    @media (max-width: 780px) {
+      .grid,
+      .meta {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-card,
+      .section {
+        padding: 22px;
+      }
+
+      .downloads {
+        gap: 10px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .button { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <section class="hero-card">
+        <div class="eyebrow">Do What the Fuck You Want to Public License</div>
+        <h1>Licence, která nic nekomplikuje.</h1>
+        <p class="lead">
+          S dílem uvolněným pod licencí WTFPL si můžete dělat cokoliv chcete. <b>Můžete ho upravit a využít komerčně, nemusíte uvádět jméno autora, ani ho žádat o povolení.</b> Vážně v tom není žádný háček, je zbytečné ho hledat. Místo toho si radši užijte práci s dílem, které vám někdo poskytl.
+        </p>
+
+        <div class="actions">
+          <a class="button primary" href="#text-licence">Přejít na text licence</a>
+          <a class="button" href="https://www.wtfpl.net" rel="noopener noreferrer">Oficiální web</a>
+          <a class="button" href="https://cs.wikipedia.org/wiki/WTFPL" rel="noopener noreferrer">Překlad na Wikipedii</a>
+        </div>
+
+        <dl class="meta">
+          <div>
+            <dt>Verze</dt>
+            <dd>2 / prosinec 2004</dd>
+          </div>
+          <div>
+            <dt>Princip</dt>
+            <dd>Dělej si, co chceš</dd>
+          </div>
+          <div>
+            <dt>Forma</dt>
+            <dd>Krátká, čitelná, bez balastu</dd>
+          </div>
+        </dl>
+      </section>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap grid">
+      <section class="section" id="text-licence">
+        <h2>Celý text licence</h2>
+        <p>
+          První verzi napsal Banlu Kemiyatorn. Autorem druhé verze je Samuel „Sam“ Hocevar.
+        </p>
+
+        <div class="license" aria-label="Celý text licence WTFPL">
+<pre>DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE
+Version 2, December 2004
+
+Copyright (C) 2004 Sam Hocevar &lt;sam@hocevar.net&gt;
+
+Everyone is permitted to copy and distribute verbatim or modified
+copies of this license document, and changing it is allowed as long
+as the name is changed.
+
+DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE
+TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
+
+0. You just DO WHAT THE FUCK YOU WANT TO.</pre>
+        </div>
+      </section>
+
+      <aside class="section">
+        <h2>Logo a odznaky</h2>
+		<p>
+          <img src="https://www.wtfpl.cz/img/WTFPL_logo.svg" width="100" alt="logo WTFPL">
+        </p>
+		<!-- <img src="https://www.wtfpl.cz/img/WTFPL_logo.svg" width="100" alt="logo WTFPL"> -->
+        <div class="downloads">
+          <a class="download" href="https://www.wtfpl.cz/img/WTFPL_logo.svg">
+            <div>
+              <strong>Stáhnout logo v SVG</strong>
+              <span>Nejlepší volba pro web a tisk</span>
+            </div>
+            <span>→</span>
+          </a>
+		  
+		  <a class="download" href="https://www.wtfpl.cz/img/WTFPL_logo_alpha.png">
+            <div>
+              <strong>Stáhnout logo v PNG</strong>
+              <span>Když nemůžete použít SVG</span>
+            </div>
+            <span>→</span>
+          </a>
+
+          <a class="download" href="https://www.wtfpl.cz/img/WTFPL_badge_1.png">
+            <div>
+              <strong>Velký odznak v PNG</strong>
+              <span>Vhodný např. do zápatí webu</span>
+            </div>
+            <span>→</span>
+          </a>
+
+          <a class="download" href="https://www.wtfpl.cz/img/WTFPL_badge_2.png">
+            <div>
+              <strong>Malý odznak v PNG</strong>
+              <span>Jednoduchá varianta, vhodná k vložení do textu</span>
+            </div>
+            <span>→</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+
+    <div class="wrap">
+      <footer class="footer">
+        <p>
+          Stránku vytvořil a provozuje <a href="https://manena.info">Václav Maněna</a>. Pokud chcete podpořit provoz, <a href="https://buymeacoffee.com/vmanena">kupte mu kafe</a>. Vznikla díky nápadu a podpoře <a href="https://www.sskola.cz">Jindry Zdráhala</a>.
+		</p>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
