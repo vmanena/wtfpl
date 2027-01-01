@@ -475,6 +475,14 @@
     .markdown h3 { margin: 18px 0 6px; font-size: 1rem; }
     .markdown p, .markdown li { color: var(--muted); }
     .markdown ul, .markdown ol { padding-left: 1.4em; }
+    #projekty .markdown > ul { padding-left: 0; }
+    #projekty .markdown > ul > li::marker { content: ""; }
+    #projekty .markdown > ul > li + li { margin-top: .65rem; }
+    #projekty .markdown > ul > li > a:first-child,
+    #projekty .markdown > ul > li > p:first-child > a:first-child {
+      font-weight: 600;
+      color: var(--text);
+    }
     .markdown code { overflow-wrap: anywhere; background: #f0f1f2; padding: 2px 4px; border-radius: 4px; }
     .markdown pre { overflow-x: auto; padding: 12px; border: 1px solid var(--line); border-radius: 10px; }
     .markdown pre code { background: none; padding: 0; }
