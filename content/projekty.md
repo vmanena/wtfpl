@@ -1,5 +1,7 @@
 Příklady webů a projektů využívajících licenci WTFPL:
 
+### České projekty
+
 - [Václav Maněna – manena.info](https://manena.info/) – osobní web, články, výukové materiály a další tvorba.
 - [Jindra Zdráhal – sskola.cz](https://www.sskola.cz/) – web Jindry Zdráhala.
 - [Záznamník](https://zaznamnik.manena.info/) – nahrávání zvuku a videa přímo v prohlížeči. [Repozitář](https://github.com/vmanena/zaznamnik).
@@ -15,5 +17,17 @@ Příklady webů a projektů využívajících licenci WTFPL:
 - [QakeTerm](https://github.com/Pitriss/QakeTerm) – správce terminálových relací pro Linux s konfigurovatelnými profily a obnovou rozložení karet.
 - [(S)Škola – nástroje a zdroje, které používám](https://orgpad.info/s/lkhXnTB5psA) – přehled výukových a digitálních nástrojů Josefa Šmída (vlastní obsah, nikoli odkazované nástroje).
 - [Cesta za pokladem](https://github.com/vmanena/cesta-za-pokladem) – tisknutelná desková hra pro děti s vyměnitelnými kartičkami s úkoly.
+
+### Zahraniční a mezinárodní projekty
+
+- [What the f*ck Python!](https://github.com/satwikkansal/wtfpython) – oblíbená výuková sbírka překvapivých příkladů v Pythonu s vysvětlením jejich chování.
+- [zimg](https://github.com/sekrit-twc/zimg) – knihovna pro změnu velikosti obrazu, převody barevných prostorů a barevné hloubky; používá ji také [filtr zscale v FFmpegu](https://www.ffmpeg.org/ffmpeg-filters.html#zscale).
+- [E-Invoice-EU](https://github.com/gflohr/e-invoice-eu) – nástroje pro vytváření elektronických faktur podle evropského standardu EN 16931 z tabulek nebo dat JSON.
+- [Emoji.Wpf](https://github.com/samhocevar/emoji.wpf) – knihovna Sama Hocevara, autora druhé verze WTFPL, pro vykreslování barevných emoji v aplikacích WPF.
+- [libcaca](https://github.com/cacalabs/libcaca) – grafická knihovna využívající místo pixelů barevné textové znaky; některé součásti projektu mají samostatné licence.
+- [zzuf](https://github.com/samhocevar/zzuf) – nástroj pro hledání chyb v programech pomocí automatických testů s pozměněnými vstupními daty.
+- [Tiny Raycaster](https://github.com/ssloy/tinyraycaster) – výukový projekt ukazující, jak pomocí jazyka C++ vykreslovat jednoduché trojrozměrné prostředí.
+
+WTFPL se netýká jen softwaru. Na [Wikimedia Commons najdete také fotografie, ilustrace a další soubory pod touto licencí](https://commons.wikimedia.org/wiki/Category:WTFPL).
 
 Znáte další projekt pod WTFPL? Můžete jej navrhnout v [repozitáři tohoto webu](https://github.com/vmanena/wtfpl/issues).
