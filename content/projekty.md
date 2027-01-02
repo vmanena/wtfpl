@@ -3,6 +3,7 @@ Příklady webů a projektů využívajících licenci WTFPL:
 ### České projekty
 
 - [Václav Maněna – manena.info](https://manena.info/) – osobní web, články, výukové materiály a další tvorba.
+- [Newsletter – newsletter.manena.info](https://newsletter.manena.info/) – newsletter Václava Maněny o vzdělávání, umělé inteligenci, kybernetické bezpečnosti a technologiích. [Repozitář](https://github.com/vmanena/newsletter).
 - [Jindra Zdráhal – sskola.cz](https://www.sskola.cz/) – web Jindry Zdráhala.
 - [Záznamník](https://zaznamnik.manena.info/) – nahrávání zvuku a videa přímo v prohlížeči. [Repozitář](https://github.com/vmanena/zaznamnik).
 - [Bezpečná hesla](https://hesla.manena.info/) – praktický průvodce správou hesel. [Repozitář](https://github.com/vmanena/hesla).
